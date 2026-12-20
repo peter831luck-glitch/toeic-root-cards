@@ -1,0 +1,5570 @@
+{
+  "updated_at": "2026-12-20",
+  "excluded_roots": [
+    "spec"
+  ],
+  "roots": [
+    {
+      "root": "tract",
+      "meaning": "拉／拖／吸引",
+      "category": "動作與引導",
+      "date": "2026-12-20",
+      "issue_no": 1,
+      "badge": "今日多益字根",
+      "title": "在專注與拉扯之間，如何簽下對的選擇？",
+      "subtitle": "從職場談判與日常分心，讀懂「拉」的力量",
+      "keywords": [
+        "合約",
+        "專注",
+        "吸引"
+      ],
+      "tagline": "拉近共識，也拉回專注",
+      "memory_tip": "先抓住字根 tract（拉），再看字首決定「往哪裡拉」。",
+      "image": "images/tract.jpg",
+      "words": [
+        {
+          "id": "contract",
+          "num": "01",
+          "word": "contract",
+          "phonetic": "[ˋkɑntrækt] / [kənˋtrækt]",
+          "posMeaning": "n. 合約；契約；v. 簽約；收縮",
+          "breakdownShort": [
+            {
+              "text": "con- (共同／一起)",
+              "isRoot": false
+            },
+            {
+              "text": "tract (拉)",
+              "isRoot": true
+            }
+          ],
+          "morphemes": [
+            {
+              "part": "con-",
+              "role": "字首 Prefix",
+              "meaning": "共同、一起"
+            },
+            {
+              "part": "tract",
+              "role": "字根 Root",
+              "meaning": "拉、牽引"
+            }
+          ],
+          "logic": "把雙方「拉在一起」達成共識，就是簽訂合約（contract）；若當動詞也表示把物體向內拉緊而「收縮」。",
+          "family": [
+            "contractual (adj. 合約的)",
+            "contractor (n. 承包商)",
+            "contraction (n. 收縮；縮寫)"
+          ],
+          "collocations": [
+            {
+              "en": "sign / renew / terminate a contract",
+              "zh": "簽署／續簽／終止合約"
+            },
+            {
+              "en": "under contract",
+              "zh": "在合約期內"
+            },
+            {
+              "en": "breach of contract",
+              "zh": "違約"
+            },
+            {
+              "en": "award a contract to...",
+              "zh": "將合約授予……"
+            }
+          ],
+          "toeicTip": "多益聽力與閱讀極高頻字！當名詞（合約）重音在前，當動詞（簽約、收縮）重音在後。切勿與 contact（聯絡）混淆。",
+          "examples": [
+            {
+              "en": "Both companies agreed to renew the service contract for another two years.",
+              "zh": "雙方公司同意將這份服務合約再續簽兩年。"
+            },
+            {
+              "en": "The city government awarded the construction contract to a local engineering firm.",
+              "zh": "市政府將這項建築工程合約授予一家在地工程公司。"
+            }
+          ],
+          "questions": [
+            {
+              "id": "contract-q1",
+              "tag": "TOEIC Part 5 搭配詞",
+              "prompt": "The supplier must submit a written notice at least 30 days before ______ the contract.",
+              "options": [
+                "terminating",
+                "contacting",
+                "attracting",
+                "subtracting"
+              ],
+              "answer": 0,
+              "explanation": "terminate a contract（終止合約）為多益經典商務搭配詞。"
+            },
+            {
+              "id": "contract-q2",
+              "tag": "TOEIC Part 5 詞性題",
+              "prompt": "All full-time employees are required to review their ______ obligations prior to signing.",
+              "options": [
+                "contract",
+                "contracted",
+                "contractual",
+                "contractually"
+              ],
+              "answer": 2,
+              "explanation": "空格後為名詞 obligations（義務），需填入形容詞 contractual（合約上的）。"
+            }
+          ]
+        },
+        {
+          "id": "contractor",
+          "num": "02",
+          "word": "contractor",
+          "phonetic": "[ˋkɑntræktɚ]",
+          "posMeaning": "n. 承包商；約聘人員",
+          "breakdownShort": [
+            {
+              "text": "con- (共同)",
+              "isRoot": false
+            },
+            {
+              "text": "tract (拉)",
+              "isRoot": true
+            },
+            {
+              "text": "-or (人／執行者)",
+              "isRoot": false
+            }
+          ],
+          "morphemes": [
+            {
+              "part": "con-",
+              "role": "字首 Prefix",
+              "meaning": "共同"
+            },
+            {
+              "part": "tract",
+              "role": "字根 Root",
+              "meaning": "拉"
+            },
+            {
+              "part": "-or",
+              "role": "字尾 Suffix",
+              "meaning": "執行動作的人"
+            }
+          ],
+          "logic": "承接合約（contract）並負責執行工作的人（-or），就是「承包商」或「外包約聘人員」。",
+          "family": [
+            "subcontractor (n. 分包商)",
+            "independent contractor (n. 獨立承攬人)"
+          ],
+          "collocations": [
+            {
+              "en": "hire an outside contractor",
+              "zh": "聘請外部承包商"
+            },
+            {
+              "en": "building / electrical contractor",
+              "zh": "建築／水電承包商"
+            },
+            {
+              "en": "independent contractor",
+              "zh": "獨立承攬人"
+            }
+          ],
+          "toeicTip": "辦公室修繕、裝潢公告與人資郵件極常出現，注意區分 contract（合約）與 contractor（承包商）。",
+          "examples": [
+            {
+              "en": "We hired a certified contractor to renovate the third-floor conference room.",
+              "zh": "我們聘請了一家合格承包商來翻修三樓的會議室。"
+            },
+            {
+              "en": "Independent contractors are responsible for filing their own business taxes.",
+              "zh": "獨立承攬人須自行負責申報營業稅務。"
+            }
+          ],
+          "questions": [
+            {
+              "id": "contractor-q1",
+              "tag": "TOEIC Part 5 語意辨析",
+              "prompt": "The facilities manager met with three ______ to compare estimates for the lobby renovation.",
+              "options": [
+                "contracts",
+                "contractors",
+                "contractions",
+                "attractions"
+              ],
+              "answer": 1,
+              "explanation": "與人會面並比較翻修估價單，對象應為複數名詞 contractors（承包商）。"
+            },
+            {
+              "id": "contractor-q2",
+              "tag": "TOEIC Part 5 職場情境",
+              "prompt": "Before entering the secure lab, every external ______ must sign in at the reception desk.",
+              "options": [
+                "contractor",
+                "contractual",
+                "attract",
+                "extract"
+              ],
+              "answer": 0,
+              "explanation": "every external 後方需接單數可數名詞指稱外部人員，故選 contractor。"
+            }
+          ]
+        },
+        {
+          "id": "attract",
+          "num": "03",
+          "word": "attract",
+          "phonetic": "[əˋtrækt]",
+          "posMeaning": "v. 吸引；引起（注意、投資）",
+          "breakdownShort": [
+            {
+              "text": "at- (朝向)",
+              "isRoot": false
+            },
+            {
+              "text": "tract (拉)",
+              "isRoot": true
+            }
+          ],
+          "morphemes": [
+            {
+              "part": "at- (ad-)",
+              "role": "字首 Prefix",
+              "meaning": "朝向、往……"
+            },
+            {
+              "part": "tract",
+              "role": "字根 Root",
+              "meaning": "拉、牽引"
+            }
+          ],
+          "logic": "將人或目光「朝自己拉過來（at-）」，就是「吸引」。",
+          "family": [
+            "attraction (n. 吸引力；景點)",
+            "attractive (adj. 有吸引力的)",
+            "unattractive (adj. 沒吸引力的)"
+          ],
+          "collocations": [
+            {
+              "en": "attract new customers / investors",
+              "zh": "吸引新顧客／投資人"
+            },
+            {
+              "en": "attract attention / interest",
+              "zh": "引起注意／興趣"
+            },
+            {
+              "en": "tourist attraction",
+              "zh": "觀光景點"
+            }
+          ],
+          "toeicTip": "行銷企劃、品牌宣傳與招募公告必考動詞，常與 customers、top talent、investment 連用。",
+          "examples": [
+            {
+              "en": "The new loyalty program was designed to attract younger shoppers to our online store.",
+              "zh": "這項新的會員集點方案旨在吸引年輕消費族群造訪我們的網店。"
+            },
+            {
+              "en": "Competitive salaries and flexible hours help the firm attract top engineering talent.",
+              "zh": "具競爭力的薪資與彈性工時有助於公司吸引頂尖工程人才。"
+            }
+          ],
+          "questions": [
+            {
+              "id": "attract-q1",
+              "tag": "TOEIC Part 5 行銷語境",
+              "prompt": "The redesigned packaging is expected to ______ a wider audience in the Asian market.",
+              "options": [
+                "attract",
+                "retract",
+                "subtract",
+                "distract"
+              ],
+              "answer": 0,
+              "explanation": "重新設計包裝的目的是「吸引（attract）」更廣泛的客群。"
+            },
+            {
+              "id": "attract-q2",
+              "tag": "TOEIC Part 5 詞性題",
+              "prompt": "The waterfront museum has quickly become the city's most popular tourist ______.",
+              "options": [
+                "attract",
+                "attractive",
+                "attraction",
+                "attractively"
+              ],
+              "answer": 2,
+              "explanation": "tourist attraction 為固定名詞片語，意為「觀光景點」。"
+            }
+          ]
+        },
+        {
+          "id": "attractive",
+          "num": "04",
+          "word": "attractive",
+          "phonetic": "[əˋtræktɪv]",
+          "posMeaning": "adj. 有吸引力的；誘人的（價格／條件）",
+          "breakdownShort": [
+            {
+              "text": "at- (朝向)",
+              "isRoot": false
+            },
+            {
+              "text": "tract (拉)",
+              "isRoot": true
+            },
+            {
+              "text": "-ive (形容詞字尾)",
+              "isRoot": false
+            }
+          ],
+          "morphemes": [
+            {
+              "part": "at-",
+              "role": "字首 Prefix",
+              "meaning": "朝向"
+            },
+            {
+              "part": "tract",
+              "role": "字根 Root",
+              "meaning": "拉"
+            },
+            {
+              "part": "-ive",
+              "role": "字尾 Suffix",
+              "meaning": "具有……性質的"
+            }
+          ],
+          "logic": "具有把人「拉過來」特質（-ive）的，在多益中常指價格、利率或福利條件很誘人。",
+          "family": [
+            "attract (v. 吸引)",
+            "attractively (adv. 具吸引力地)",
+            "attractiveness (n. 吸引力)"
+          ],
+          "collocations": [
+            {
+              "en": "an attractive offer / salary package",
+              "zh": "具吸引力的報價／薪資方案"
+            },
+            {
+              "en": "an attractive alternative",
+              "zh": "誘人的替代方案"
+            },
+            {
+              "en": "financially attractive",
+              "zh": "在財務上具吸引力的"
+            }
+          ],
+          "toeicTip": "商務語境中幾乎都考「方案、利率、價格、職位福利具有吸引力」。",
+          "examples": [
+            {
+              "en": "The bank offers an attractive interest rate for first-time home buyers.",
+              "zh": "該銀行為首購族提供極具吸引力的房貸利率。"
+            },
+            {
+              "en": "Remote work has made the position much more attractive to experienced applicants.",
+              "zh": "遠距工作讓這個職缺對資深應徵者更具吸引力。"
+            }
+          ],
+          "questions": [
+            {
+              "id": "attractive-q1",
+              "tag": "TOEIC Part 5 詞性題",
+              "prompt": "Thanks to the seasonal discount, the annual subscription is now a very ______ option.",
+              "options": [
+                "attract",
+                "attraction",
+                "attractive",
+                "attractively"
+              ],
+              "answer": 2,
+              "explanation": "very 與名詞 option 之間需填入形容詞 attractive。"
+            },
+            {
+              "id": "attractive-q2",
+              "tag": "TOEIC Part 5 副詞延伸",
+              "prompt": "All seasonal gift baskets are ______ packaged and include a personalized greeting card.",
+              "options": [
+                "attract",
+                "attractive",
+                "attraction",
+                "attractively"
+              ],
+              "answer": 3,
+              "explanation": "修飾過去分詞 packaged 需用副詞 attractively。"
+            }
+          ]
+        },
+        {
+          "id": "distract",
+          "num": "05",
+          "word": "distract",
+          "phonetic": "[dɪˋstrækt]",
+          "posMeaning": "v. 使分心；轉移注意力",
+          "breakdownShort": [
+            {
+              "text": "dis- (分開／離散)",
+              "isRoot": false
+            },
+            {
+              "text": "tract (拉)",
+              "isRoot": true
+            }
+          ],
+          "morphemes": [
+            {
+              "part": "dis-",
+              "role": "字首 Prefix",
+              "meaning": "分開、四散"
+            },
+            {
+              "part": "tract",
+              "role": "字根 Root",
+              "meaning": "拉"
+            }
+          ],
+          "logic": "把集中的注意力往不同方向「拉開（dis-）」，自然就會「分心」。",
+          "family": [
+            "distraction (n. 干擾；分心的事物)",
+            "distracted (adj. 分心的)",
+            "distracting (adj. 令人分心的)"
+          ],
+          "collocations": [
+            {
+              "en": "distract someone from (doing) sth.",
+              "zh": "使某人分心而無法專注於……"
+            },
+            {
+              "en": "be easily distracted by...",
+              "zh": "容易被……干擾而分心"
+            },
+            {
+              "en": "minimize distractions",
+              "zh": "將干擾降至最低"
+            }
+          ],
+          "toeicTip": "必背介系詞搭配：distract A from B。",
+          "examples": [
+            {
+              "en": "Please silence your mobile phones so they do not distract the speakers during the keynote.",
+              "zh": "請將手機調成靜音，以免在主題演講期間讓講者分心。"
+            },
+            {
+              "en": "Constant email notifications can easily distract employees from high-priority projects.",
+              "zh": "頻繁的電子郵件通知很容易讓員工分心，無法專注於高優先專案。"
+            }
+          ],
+          "questions": [
+            {
+              "id": "distract-q1",
+              "tag": "TOEIC Part 5 介系詞搭配",
+              "prompt": "Noise from the nearby construction site has been distracting staff ______ their daily tasks.",
+              "options": [
+                "from",
+                "with",
+                "into",
+                "about"
+              ],
+              "answer": 0,
+              "explanation": "distract + 人 + from + 事物，表示「使某人分心而偏離某事」。"
+            },
+            {
+              "id": "distract-q2",
+              "tag": "TOEIC Part 5 詞性辨析",
+              "prompt": "To reduce workplace ______, the company created quiet zones on every floor.",
+              "options": [
+                "distract",
+                "distracting",
+                "distractions",
+                "distracted"
+              ],
+              "answer": 2,
+              "explanation": "reduce workplace 後方需接名詞當受詞，故選 distractions。"
+            }
+          ]
+        },
+        {
+          "id": "extract",
+          "num": "06",
+          "word": "extract",
+          "phonetic": "[ɪkˋstrækt] / [ˋɛkstrækt]",
+          "posMeaning": "v. 摘錄；提取；萃取；n. 摘錄；萃取物",
+          "breakdownShort": [
+            {
+              "text": "ex- (向外)",
+              "isRoot": false
+            },
+            {
+              "text": "tract (拉)",
+              "isRoot": true
+            }
+          ],
+          "morphemes": [
+            {
+              "part": "ex-",
+              "role": "字首 Prefix",
+              "meaning": "向外、出來"
+            },
+            {
+              "part": "tract",
+              "role": "字根 Root",
+              "meaning": "拉"
+            }
+          ],
+          "logic": "從資料或原料裡把精華「往外拉出來（ex-）」，即提取數據或萃取成分。",
+          "family": [
+            "extraction (n. 提取；萃取)",
+            "extractor (n. 萃取器)"
+          ],
+          "collocations": [
+            {
+              "en": "extract data from a database",
+              "zh": "從資料庫擷取資料"
+            },
+            {
+              "en": "natural plant extract",
+              "zh": "天然植物萃取物"
+            },
+            {
+              "en": "an extract from the report",
+              "zh": "報告中的一段摘錄"
+            }
+          ],
+          "toeicTip": "IT 題組常考 extract data from...，食品或保養品廣告則常考名詞「萃取物」。",
+          "examples": [
+            {
+              "en": "The new analytics tool allows teams to extract key sales metrics from raw spreadsheets in seconds.",
+              "zh": "這款新的分析工具能讓團隊在幾秒內從原始試算表中提取關鍵銷售指標。"
+            },
+            {
+              "en": "Our organic skincare line is formulated with pure green tea extract.",
+              "zh": "我們的有機保養品系列採用純天然綠茶萃取物調配而成。"
+            }
+          ],
+          "questions": [
+            {
+              "id": "extract-q1",
+              "tag": "TOEIC Part 5 資訊語境",
+              "prompt": "The software automatically ______ customer feedback from survey responses to generate a summary.",
+              "options": [
+                "extracts",
+                "retracts",
+                "subtracts",
+                "contracts"
+              ],
+              "answer": 0,
+              "explanation": "從問卷回覆中「提取／擷取（extracts）」回饋，故選 extracts。"
+            },
+            {
+              "id": "extract-q2",
+              "tag": "TOEIC Part 5 名詞用法",
+              "prompt": "The beverage contains real lemon ______ rather than artificial flavoring.",
+              "options": [
+                "extract",
+                "tractor",
+                "contract",
+                "traction"
+              ],
+              "answer": 0,
+              "explanation": "句意為「含有真正的檸檬萃取物」，故選名詞 extract。"
+            }
+          ]
+        },
+        {
+          "id": "subtract",
+          "num": "07",
+          "word": "subtract",
+          "phonetic": "[səbˋtrækt]",
+          "posMeaning": "v. 扣除；減去",
+          "breakdownShort": [
+            {
+              "text": "sub- (在下方／從中)",
+              "isRoot": false
+            },
+            {
+              "text": "tract (拉)",
+              "isRoot": true
+            }
+          ],
+          "morphemes": [
+            {
+              "part": "sub-",
+              "role": "字首 Prefix",
+              "meaning": "從下方抽走"
+            },
+            {
+              "part": "tract",
+              "role": "字根 Root",
+              "meaning": "拉"
+            }
+          ],
+          "logic": "從總數下方「抽拉掉（sub-）」一部分，就是財務與數學上的「扣除、減去」。",
+          "family": [
+            "subtraction (n. 減法；扣除)"
+          ],
+          "collocations": [
+            {
+              "en": "subtract A from B",
+              "zh": "從 B 中扣除 A"
+            },
+            {
+              "en": "subtract expenses from revenue",
+              "zh": "從營收中扣除支出"
+            },
+            {
+              "en": "be subtracted automatically",
+              "zh": "自動扣除"
+            }
+          ],
+          "toeicTip": "注意方向性：subtract A from B 是「從 B 裡面扣掉 A」，常與 deduct 互換出現。",
+          "examples": [
+            {
+              "en": "To calculate net profit, subtract total operating expenses from gross revenue.",
+              "zh": "要計算淨利，請從總營收中扣除總營業費用。"
+            },
+            {
+              "en": "The promotional voucher amount will be subtracted automatically at checkout.",
+              "zh": "優惠券折抵金額將在結帳時自動扣除。"
+            }
+          ],
+          "questions": [
+            {
+              "id": "subtract-q1",
+              "tag": "TOEIC Part 5 財務搭配",
+              "prompt": "Please remember to ______ the returned items from the final invoice total.",
+              "options": [
+                "attract",
+                "subtract",
+                "distract",
+                "abstract"
+              ],
+              "answer": 1,
+              "explanation": "subtract A from B 意為「從 B 扣除 A」。"
+            },
+            {
+              "id": "subtract-q2",
+              "tag": "TOEIC Part 5 介系詞題",
+              "prompt": "A 15 percent member discount was subtracted ______ the original price of the ticket.",
+              "options": [
+                "to",
+                "by",
+                "from",
+                "with"
+              ],
+              "answer": 2,
+              "explanation": "被動語態 be subtracted from... 表示「從……中被扣除」。"
+            }
+          ]
+        },
+        {
+          "id": "retract",
+          "num": "08",
+          "word": "retract",
+          "phonetic": "[rɪˋtrækt]",
+          "posMeaning": "v. 撤回；收回（聲明、提案）",
+          "breakdownShort": [
+            {
+              "text": "re- (往回)",
+              "isRoot": false
+            },
+            {
+              "text": "tract (拉)",
+              "isRoot": true
+            }
+          ],
+          "morphemes": [
+            {
+              "part": "re-",
+              "role": "字首 Prefix",
+              "meaning": "往回、向後"
+            },
+            {
+              "part": "tract",
+              "role": "字根 Root",
+              "meaning": "拉"
+            }
+          ],
+          "logic": "把說出去的話或發布的聲明「往回拉（re-）」，就是「撤回、收回」。",
+          "family": [
+            "retraction (n. 撤回；更正聲明)",
+            "retractable (adj. 可伸縮的)"
+          ],
+          "collocations": [
+            {
+              "en": "retract a statement / claim",
+              "zh": "撤回聲明／主張"
+            },
+            {
+              "en": "retract an offer",
+              "zh": "撤回報價／錄取通知"
+            },
+            {
+              "en": "issue a formal retraction",
+              "zh": "發布正式撤回聲明"
+            }
+          ],
+          "toeicTip": "多益 800+ 高分詞彙，常出現在公關更正啟事或撤回報價郵件中，近義詞為 withdraw。",
+          "examples": [
+            {
+              "en": "The spokesperson was forced to retract his earlier remarks after the audit report was released.",
+              "zh": "在稽核報告公布後，發言人被迫收回先前發表的言論。"
+            },
+            {
+              "en": "The vendor may retract the discounted quote if the order is not confirmed by Friday.",
+              "zh": "若週五前未確認訂單，供應商可能會撤回這份優惠報價。"
+            }
+          ],
+          "questions": [
+            {
+              "id": "retract-q1",
+              "tag": "TOEIC Part 5 高分詞彙",
+              "prompt": "After discovering an error in the data, the magazine decided to ______ the article immediately.",
+              "options": [
+                "retract",
+                "attract",
+                "contract",
+                "extract"
+              ],
+              "answer": 0,
+              "explanation": "發現數據錯誤後決定立即「撤回（retract）」文章。"
+            },
+            {
+              "id": "retract-q2",
+              "tag": "TOEIC Part 5 衍生名詞",
+              "prompt": "The board demanded a public ______ following the inaccurate news broadcast.",
+              "options": [
+                "retract",
+                "retracted",
+                "retraction",
+                "retractable"
+              ],
+              "answer": 2,
+              "explanation": "a public 後需接名詞，a public retraction 意為「公開撤回聲明」。"
+            }
+          ]
+        },
+        {
+          "id": "abstract",
+          "num": "09",
+          "word": "abstract",
+          "phonetic": "[ˋæbstrækt]",
+          "posMeaning": "n. 摘要；大綱；adj. 抽象的",
+          "breakdownShort": [
+            {
+              "text": "abs- (離開／抽出)",
+              "isRoot": false
+            },
+            {
+              "text": "tract (拉)",
+              "isRoot": true
+            }
+          ],
+          "morphemes": [
+            {
+              "part": "abs- (ab-)",
+              "role": "字首 Prefix",
+              "meaning": "離開、抽離"
+            },
+            {
+              "part": "tract",
+              "role": "字根 Root",
+              "meaning": "拉"
+            }
+          ],
+          "logic": "把概念從具體事物中「抽離（abs-）拉出」是抽象的；把文章重點抽出來當名詞就是「摘要」。",
+          "family": [
+            "abstraction (n. 抽象概念)",
+            "in the abstract (phr. 理論上)"
+          ],
+          "collocations": [
+            {
+              "en": "submit a 200-word abstract",
+              "zh": "提交 200 字的摘要"
+            },
+            {
+              "en": "abstract art / concepts",
+              "zh": "抽象藝術／抽象概念"
+            },
+            {
+              "en": "conference abstract",
+              "zh": "研討會論文摘要"
+            }
+          ],
+          "toeicTip": "研討會徵稿公告常考名詞「摘要（abstract）」，切勿只記得「抽象的」。",
+          "examples": [
+            {
+              "en": "Presenters must submit a brief abstract of their research topic by August 15.",
+              "zh": "發表人必須在 8 月 15 日前提交研究主題的簡短摘要。"
+            },
+            {
+              "en": "The gallery is currently hosting an exhibition of modern abstract paintings.",
+              "zh": "這間藝廊目前正舉辦現代抽象畫特展。"
+            }
+          ],
+          "questions": [
+            {
+              "id": "abstract-q1",
+              "tag": "TOEIC Part 5 研討會語境",
+              "prompt": "Anyone wishing to speak at the summit should upload a one-page ______ to the portal.",
+              "options": [
+                "abstract",
+                "contractor",
+                "traction",
+                "subtraction"
+              ],
+              "answer": 0,
+              "explanation": "在峰會發表講話須上傳一頁的「摘要（abstract）」。"
+            },
+            {
+              "id": "abstract-q2",
+              "tag": "TOEIC Part 5 語意辨析",
+              "prompt": "Rather than discussing ______ theories, the workshop focuses on practical management tools.",
+              "options": [
+                "abstract",
+                "attractive",
+                "contractual",
+                "retractable"
+              ],
+              "answer": 0,
+              "explanation": "與 practical（實用的）對比，應選 abstract（抽象的）。"
+            }
+          ]
+        },
+        {
+          "id": "traction",
+          "num": "10",
+          "word": "traction",
+          "phonetic": "[ˋtrækʃən]",
+          "posMeaning": "n. 市場動能；進展；牽引力",
+          "breakdownShort": [
+            {
+              "text": "tract (拉)",
+              "isRoot": true
+            },
+            {
+              "text": "-ion (名詞字尾)",
+              "isRoot": false
+            }
+          ],
+          "morphemes": [
+            {
+              "part": "tract",
+              "role": "字根 Root",
+              "meaning": "拉、牽引"
+            },
+            {
+              "part": "-ion",
+              "role": "字尾 Suffix",
+              "meaning": "抽象名詞（狀態／力量）"
+            }
+          ],
+          "logic": "原本指輪胎抓地產生的牽引力，商務英文引申為產品或想法開始「獲得市場動能與進展」。",
+          "family": [
+            "gain traction (phr. 獲得動能)",
+            "lose traction (phr. 失去動能)"
+          ],
+          "collocations": [
+            {
+              "en": "gain / build traction",
+              "zh": "獲得進展／市場動能"
+            },
+            {
+              "en": "lose traction",
+              "zh": "失去動能／熱度退燒"
+            },
+            {
+              "en": "strong market traction",
+              "zh": "強勁的市場成長動能"
+            }
+          ],
+          "toeicTip": "商務文章超高頻片語 gain traction（獲得市場認同與進展）。",
+          "examples": [
+            {
+              "en": "The startup's subscription app has gained significant traction among small business owners.",
+              "zh": "這家新創公司的訂閱制應用程式在中小企業主之間獲得了顯著的市場動能。"
+            },
+            {
+              "en": "Sustainable packaging initiatives are steadily gaining traction across the retail industry.",
+              "zh": "永續包裝倡議正穩定地在零售業中普及並獲得重視。"
+            }
+          ],
+          "questions": [
+            {
+              "id": "traction-q1",
+              "tag": "TOEIC Part 5 商務慣用語",
+              "prompt": "The newly launched electric scooter has quickly ______ traction in major European cities.",
+              "options": [
+                "gained",
+                "signed",
+                "subtracted",
+                "distracted"
+              ],
+              "answer": 0,
+              "explanation": "gain traction 為固定商務搭配，意為「獲得市場動能」。"
+            },
+            {
+              "id": "traction-q2",
+              "tag": "TOEIC Part 5 語意題",
+              "prompt": "Despite strong initial publicity, the proposal failed to build enough ______ among board members.",
+              "options": [
+                "traction",
+                "retraction",
+                "extraction",
+                "contraction"
+              ],
+              "answer": 0,
+              "explanation": "未能在董事會間建立足夠的支持動能（traction）。"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "root": "dict",
+      "meaning": "說／宣告",
+      "category": "溝通與表達",
+      "date": "2026-12-20",
+      "issue_no": 2,
+      "badge": "多益核心字根",
+      "title": "會議室裡的一句話，為何能決定專案走向？",
+      "subtitle": "從預測趨勢到下達決策，掌握「說」的商務詞彙",
+      "keywords": [
+        "預測",
+        "指示",
+        "決策"
+      ],
+      "tagline": "說出判斷，也說清立場",
+      "memory_tip": "抓住字根 dict（說），搭配字首就能秒懂「預先說、反著說、指出來說」。",
+      "image": "",
+      "words": [
+        {
+          "id": "predict",
+          "num": "01",
+          "word": "predict",
+          "phonetic": "[prɪˋdɪkt]",
+          "posMeaning": "v. 預測；預料",
+          "breakdownShort": [
+            {
+              "text": "pre- (預先)",
+              "isRoot": false
+            },
+            {
+              "text": "dict (說)",
+              "isRoot": true
+            }
+          ],
+          "morphemes": [
+            {
+              "part": "pre-",
+              "role": "字首 Prefix",
+              "meaning": "預先、在前"
+            },
+            {
+              "part": "dict",
+              "role": "字根 Root",
+              "meaning": "說、宣告"
+            }
+          ],
+          "logic": "在事情發生前「預先說出來」，就是「預測」。",
+          "family": [
+            "prediction (n. 預測)",
+            "predictable (adj. 可預測的)",
+            "unpredictable (adj. 難以預測的)"
+          ],
+          "collocations": [
+            {
+              "en": "predict market trends",
+              "zh": "預測市場趨勢"
+            },
+            {
+              "en": "accurately predict sales",
+              "zh": "準確預測銷售額"
+            },
+            {
+              "en": "as predicted",
+              "zh": "正如所料"
+            }
+          ],
+          "toeicTip": "多益財報與市場分析必考動詞，常考名詞 prediction 與形容詞 predictable。",
+          "examples": [
+            {
+              "en": "Analysts predict that global EV sales will rise by 18% next year.",
+              "zh": "分析師預測明年全球電動車銷量將成長 18%。"
+            },
+            {
+              "en": "It is difficult to predict how consumers will react to the price change.",
+              "zh": "很難預測消費者對價格調整會有何反應。"
+            }
+          ],
+          "questions": [
+            {
+              "id": "predict-q1",
+              "tag": "TOEIC Part 5 語意題",
+              "prompt": "Economists ______ a steady recovery in the manufacturing sector over the next two quarters.",
+              "options": [
+                "predict",
+                "contradict",
+                "dedicate",
+                "verdict"
+              ],
+              "answer": 0,
+              "explanation": "經濟學家「預測（predict）」製造業未來兩季穩步復甦。"
+            },
+            {
+              "id": "predict-q2",
+              "tag": "TOEIC Part 5 詞性題",
+              "prompt": "The financial ______ made by the consulting team proved remarkably accurate.",
+              "options": [
+                "predict",
+                "predicted",
+                "predictions",
+                "predictably"
+              ],
+              "answer": 2,
+              "explanation": "The financial 後方需接名詞 predictions（預測）。"
+            }
+          ]
+        },
+        {
+          "id": "indicate",
+          "num": "02",
+          "word": "indicate",
+          "phonetic": "[ˋɪndə͵ket]",
+          "posMeaning": "v. 指出；顯示；表明",
+          "breakdownShort": [
+            {
+              "text": "in- (向內／指向)",
+              "isRoot": false
+            },
+            {
+              "text": "dic (說)",
+              "isRoot": true
+            },
+            {
+              "text": "-ate (動詞字尾)",
+              "isRoot": false
+            }
+          ],
+          "morphemes": [
+            {
+              "part": "in-",
+              "role": "字首 Prefix",
+              "meaning": "指向、進入"
+            },
+            {
+              "part": "dic/dict",
+              "role": "字根 Root",
+              "meaning": "說"
+            },
+            {
+              "part": "-ate",
+              "role": "字尾 Suffix",
+              "meaning": "動詞字尾"
+            }
+          ],
+          "logic": "指向某個方向並「說出來」，就是「表明、顯示」。",
+          "family": [
+            "indication (n. 跡象；指示)",
+            "indicator (n. 指標)",
+            "indicative (adj. 顯示……的)"
+          ],
+          "collocations": [
+            {
+              "en": "indicate a preference",
+              "zh": "表達偏好"
+            },
+            {
+              "en": "data indicates that...",
+              "zh": "數據顯示……"
+            },
+            {
+              "en": "key performance indicator",
+              "zh": "關鍵績效指標（KPI）"
+            }
+          ],
+          "toeicTip": "圖表題與調查報告超高頻字！常接 that 子句（Survey results indicate that...）。",
+          "examples": [
+            {
+              "en": "Recent survey results indicate that most customers prefer contactless payment.",
+              "zh": "近期調查結果顯示，多數顧客偏好非接觸式付款。"
+            },
+            {
+              "en": "Please indicate your meal preference on the registration form.",
+              "zh": "請在報名表上註明您的餐點偏好。"
+            }
+          ],
+          "questions": [
+            {
+              "id": "indicate-q1",
+              "tag": "TOEIC Part 5 報告語境",
+              "prompt": "Preliminary figures ______ that Q3 revenue exceeded our initial target.",
+              "options": [
+                "indicate",
+                "dictate",
+                "dedicate",
+                "addict"
+              ],
+              "answer": 0,
+              "explanation": "初步數據「顯示（indicate）」第三季營收超越原定目標。"
+            },
+            {
+              "id": "indicate-q2",
+              "tag": "TOEIC Part 5 詞性題",
+              "prompt": "Customer retention rate is a reliable ______ of long-term business growth.",
+              "options": [
+                "indicate",
+                "indicator",
+                "indicative",
+                "indicated"
+              ],
+              "answer": 1,
+              "explanation": "a reliable 後需接單數名詞 indicator（指標）。"
+            }
+          ]
+        },
+        {
+          "id": "dedicate",
+          "num": "03",
+          "word": "dedicate",
+          "phonetic": "[ˋdɛdə͵ket]",
+          "posMeaning": "v. 奉獻；致力於；專用於",
+          "breakdownShort": [
+            {
+              "text": "de- (完全／向下)",
+              "isRoot": false
+            },
+            {
+              "text": "dic (宣告)",
+              "isRoot": true
+            },
+            {
+              "text": "-ate (動詞字尾)",
+              "isRoot": false
+            }
+          ],
+          "morphemes": [
+            {
+              "part": "de-",
+              "role": "字首 Prefix",
+              "meaning": "完全、徹底"
+            },
+            {
+              "part": "dic",
+              "role": "字根 Root",
+              "meaning": "宣告"
+            },
+            {
+              "part": "-ate",
+              "role": "字尾 Suffix",
+              "meaning": "動詞字尾"
+            }
+          ],
+          "logic": "鄭重「宣告」把時間、資源或心力獻給某項目標。",
+          "family": [
+            "dedicated (adj. 敬業的；專用的)",
+            "dedication (n. 奉獻；投入)"
+          ],
+          "collocations": [
+            {
+              "en": "be dedicated to + V-ing / N",
+              "zh": "致力於……"
+            },
+            {
+              "en": "a dedicated team / server",
+              "zh": "敬業團隊／專用伺服器"
+            },
+            {
+              "en": "dedicate time and resources to",
+              "zh": "投入時間與資源於"
+            }
+          ],
+          "toeicTip": "多益超級陷阱：be dedicated to 的 to 是介系詞，後面必須接名詞或動名詞（V-ing）！",
+          "examples": [
+            {
+              "en": "Our support team is dedicated to resolving client issues within 24 hours.",
+              "zh": "我們的支援團隊致力於在 24 小時內解決客戶問題。"
+            },
+            {
+              "en": "The company dedicated an entire floor to product research and testing.",
+              "zh": "公司將整層樓專門用於產品研發與測試。"
+            }
+          ],
+          "questions": [
+            {
+              "id": "dedicate-q1",
+              "tag": "TOEIC Part 5 必考文法",
+              "prompt": "Ms. Lin is dedicated to ______ sustainable practices across our supply chain.",
+              "options": [
+                "promote",
+                "promoting",
+                "promoted",
+                "promotion"
+              ],
+              "answer": 1,
+              "explanation": "be dedicated to 後的 to 為介系詞，後面接動名詞 promoting。"
+            },
+            {
+              "id": "dedicate-q2",
+              "tag": "TOEIC Part 5 詞性題",
+              "prompt": "The award recognizes employees who have shown exceptional ______ to customer service.",
+              "options": [
+                "dedicate",
+                "dedicated",
+                "dedication",
+                "dedicating"
+              ],
+              "answer": 2,
+              "explanation": "exceptional（傑出的）後接名詞 dedication（投入／奉獻）。"
+            }
+          ]
+        },
+        {
+          "id": "contradict",
+          "num": "04",
+          "word": "contradict",
+          "phonetic": "[͵kɑntrəˋdɪkt]",
+          "posMeaning": "v. 反駁；與……矛盾",
+          "breakdownShort": [
+            {
+              "text": "contra- (相反)",
+              "isRoot": false
+            },
+            {
+              "text": "dict (說)",
+              "isRoot": true
+            }
+          ],
+          "morphemes": [
+            {
+              "part": "contra-",
+              "role": "字首 Prefix",
+              "meaning": "相反、對立"
+            },
+            {
+              "part": "dict",
+              "role": "字根 Root",
+              "meaning": "說"
+            }
+          ],
+          "logic": "對著原本的說法「反著說（contra-）」，就是「反駁、矛盾」。",
+          "family": [
+            "contradiction (n. 矛盾)",
+            "contradictory (adj. 互相矛盾的)"
+          ],
+          "collocations": [
+            {
+              "en": "contradict a statement / report",
+              "zh": "與聲明／報告矛盾"
+            },
+            {
+              "en": "contradictory information",
+              "zh": "互相矛盾的資訊"
+            },
+            {
+              "en": "direct contradiction",
+              "zh": "直接矛盾"
+            }
+          ],
+          "toeicTip": "稽核報告、法務信件與 Part 7 雙篇閱讀比對題常見字。",
+          "examples": [
+            {
+              "en": "The new audit findings directly contradict the figures in last month's report.",
+              "zh": "新的稽核結果與上個月報告中的數字直接矛盾。"
+            },
+            {
+              "en": "Witnesses gave contradictory accounts of how the warehouse accident occurred.",
+              "zh": "目擊者對倉庫意外如何發生給出了互相矛盾的說法。"
+            }
+          ],
+          "questions": [
+            {
+              "id": "contradict-q1",
+              "tag": "TOEIC Part 5 語意題",
+              "prompt": "Several clauses in the revised policy appear to ______ our existing HR guidelines.",
+              "options": [
+                "contradict",
+                "predict",
+                "indicate",
+                "dedicate"
+              ],
+              "answer": 0,
+              "explanation": "修訂政策中的多項條款似乎與現有人資準則「矛盾（contradict）」。"
+            },
+            {
+              "id": "contradict-q2",
+              "tag": "TOEIC Part 5 詞性題",
+              "prompt": "The marketing team apologized for sending ______ discount details to subscribers.",
+              "options": [
+                "contradict",
+                "contradiction",
+                "contradictory",
+                "contradicted"
+              ],
+              "answer": 2,
+              "explanation": "修飾名詞 discount details 需用形容詞 contradictory（互相矛盾的）。"
+            }
+          ]
+        },
+        {
+          "id": "dictate",
+          "num": "05",
+          "word": "dictate",
+          "phonetic": "[ˋdɪktet]",
+          "posMeaning": "v. 規定；支配；口述",
+          "breakdownShort": [
+            {
+              "text": "dict (說)",
+              "isRoot": true
+            },
+            {
+              "text": "-ate (動詞字尾)",
+              "isRoot": false
+            }
+          ],
+          "morphemes": [
+            {
+              "part": "dict",
+              "role": "字根 Root",
+              "meaning": "說、下令"
+            },
+            {
+              "part": "-ate",
+              "role": "字尾 Suffix",
+              "meaning": "動詞字尾"
+            }
+          ],
+          "logic": "用權威口氣「說了算」，在商務中指「決定、支配（條件／價格）」或「口述記錄」。",
+          "family": [
+            "dictation (n. 口述；聽寫)",
+            "dictator (n. 獨裁者)"
+          ],
+          "collocations": [
+            {
+              "en": "market conditions dictate prices",
+              "zh": "市場狀況決定價格"
+            },
+            {
+              "en": "dictate terms",
+              "zh": "單方面規定條件"
+            },
+            {
+              "en": "dictate a memo",
+              "zh": "口述備忘錄"
+            }
+          ],
+          "toeicTip": "多益商業文章常考「市場／預算／法規決定（dictate）策略或價格」。",
+          "examples": [
+            {
+              "en": "Tight budget constraints will largely dictate the scope of this year's IT upgrade.",
+              "zh": "緊縮的預算限制將在很大程度上決定今年 IT 升級的規模。"
+            },
+            {
+              "en": "Supply and demand typically dictate seasonal hotel room rates.",
+              "zh": "供需關係通常決定旅遊旺季的飯店房價。"
+            }
+          ],
+          "questions": [
+            {
+              "id": "dictate-q1",
+              "tag": "TOEIC Part 5 商務語境",
+              "prompt": "Safety regulations strictly ______ how chemical materials must be stored on site.",
+              "options": [
+                "dictate",
+                "predict",
+                "verdict",
+                "addict"
+              ],
+              "answer": 0,
+              "explanation": "安全法規嚴格「規定（dictate）」化學原料的存放方式。"
+            },
+            {
+              "id": "dictate-q2",
+              "tag": "TOEIC Part 5 語意辨析",
+              "prompt": "Production timelines are often ______ by the availability of raw semiconductors.",
+              "options": [
+                "dictated",
+                "dedicated",
+                "indicated",
+                "contradicted"
+              ],
+              "answer": 0,
+              "explanation": "生產時程常受原料供應情況「支配／決定（dictated）」。"
+            }
+          ]
+        },
+        {
+          "id": "verdict",
+          "num": "06",
+          "word": "verdict",
+          "phonetic": "[ˋvɝdɪkt]",
+          "posMeaning": "n. 裁決；定論；評價",
+          "breakdownShort": [
+            {
+              "text": "ver- (真實)",
+              "isRoot": false
+            },
+            {
+              "text": "dict (說)",
+              "isRoot": true
+            }
+          ],
+          "morphemes": [
+            {
+              "part": "ver-",
+              "role": "字首 Prefix",
+              "meaning": "真實（如 verify）"
+            },
+            {
+              "part": "dict",
+              "role": "字根 Root",
+              "meaning": "說"
+            }
+          ],
+          "logic": "在審理後「說出真相與最終結論」，即法庭的「裁決」或市場的「最終評價」。",
+          "family": [
+            "reach a verdict (phr. 達成裁決)",
+            "final verdict (phr. 最終結論)"
+          ],
+          "collocations": [
+            {
+              "en": "reach / deliver a verdict",
+              "zh": "達成／宣讀裁決"
+            },
+            {
+              "en": "the final verdict on a product",
+              "zh": "對產品的最終評價"
+            },
+            {
+              "en": "favorable verdict",
+              "zh": "有利的裁決"
+            }
+          ],
+          "toeicTip": "常出現在專利訴訟新聞或產品評測文章的結語（The final verdict is...）。",
+          "examples": [
+            {
+              "en": "The jury is expected to reach a verdict in the patent dispute by Thursday.",
+              "zh": "陪審團預計將於週四前就這起專利糾紛達成裁決。"
+            },
+            {
+              "en": "After three weeks of field testing, the engineering team's verdict was overwhelmingly positive.",
+              "zh": "經過三週實地測試後，工程團隊給出的最終評價極為正面。"
+            }
+          ],
+          "questions": [
+            {
+              "id": "verdict-q1",
+              "tag": "TOEIC Part 5 搭配詞",
+              "prompt": "After hours of deliberation, the arbitration panel finally reached a ______.",
+              "options": [
+                "verdict",
+                "predict",
+                "indication",
+                "dictation"
+              ],
+              "answer": 0,
+              "explanation": "reach a verdict 為固定搭配，意為「達成裁決」。"
+            },
+            {
+              "id": "verdict-q2",
+              "tag": "TOEIC Part 5 商務語境",
+              "prompt": "Consumer reviewers delivered a favorable ______ on the laptop's battery life.",
+              "options": [
+                "verdict",
+                "jurisdiction",
+                "contradiction",
+                "dedication"
+              ],
+              "answer": 0,
+              "explanation": "deliver a favorable verdict 意為「給出正面評價／結論」。"
+            }
+          ]
+        },
+        {
+          "id": "jurisdiction",
+          "num": "07",
+          "word": "jurisdiction",
+          "phonetic": "[͵dʒʊrɪsˋdɪkʃən]",
+          "posMeaning": "n. 管轄權；司法轄區",
+          "breakdownShort": [
+            {
+              "text": "juris- (法律)",
+              "isRoot": false
+            },
+            {
+              "text": "dict (宣告)",
+              "isRoot": true
+            },
+            {
+              "text": "-ion (名詞字尾)",
+              "isRoot": false
+            }
+          ],
+          "morphemes": [
+            {
+              "part": "juris-",
+              "role": "字首 Prefix",
+              "meaning": "法律（如 jury）"
+            },
+            {
+              "part": "dict",
+              "role": "字根 Root",
+              "meaning": "宣告"
+            },
+            {
+              "part": "-ion",
+              "role": "字尾 Suffix",
+              "meaning": "名詞字尾"
+            }
+          ],
+          "logic": "有權力「宣告法律適用範圍」的地方，就是「管轄權、轄區」。",
+          "family": [
+            "jurisdictional (adj. 管轄權的)"
+          ],
+          "collocations": [
+            {
+              "en": "fall under the jurisdiction of...",
+              "zh": "屬於……的管轄範圍"
+            },
+            {
+              "en": "local / tax jurisdiction",
+              "zh": "當地／稅務管轄區"
+            },
+            {
+              "en": "outside our jurisdiction",
+              "zh": "超出我們的管轄範圍"
+            }
+          ],
+          "toeicTip": "跨國合約、稅務合規與政府法規題組的 850+ 高分詞彙！",
+          "examples": [
+            {
+              "en": "Tax reporting rules vary significantly depending on the local jurisdiction.",
+              "zh": "稅務申報規定會因當地管轄區而有顯著差異。"
+            },
+            {
+              "en": "The environmental complaint falls under the jurisdiction of the municipal bureau.",
+              "zh": "這起環保申訴屬於市政府相關局處的管轄範圍。"
+            }
+          ],
+          "questions": [
+            {
+              "id": "jurisdiction-q1",
+              "tag": "TOEIC Part 5 固定搭配",
+              "prompt": "Cross-border data transfers must comply with privacy laws in each ______.",
+              "options": [
+                "jurisdiction",
+                "prediction",
+                "contradiction",
+                "dictation"
+              ],
+              "answer": 0,
+              "explanation": "跨境資料傳輸須遵守各「管轄區（jurisdiction）」的隱私法規。"
+            },
+            {
+              "id": "jurisdiction-q2",
+              "tag": "TOEIC Part 5 介系詞搭配",
+              "prompt": "Import tariffs fall ______ the jurisdiction of the Ministry of Finance.",
+              "options": [
+                "under",
+                "into",
+                "over",
+                "beside"
+              ],
+              "answer": 0,
+              "explanation": "fall under the jurisdiction of 為固定片語，意為「屬於……管轄範圍」。"
+            }
+          ]
+        },
+        {
+          "id": "indicator",
+          "num": "08",
+          "word": "indicator",
+          "phonetic": "[ˋɪndə͵ketɚ]",
+          "posMeaning": "n. 指標；指示器",
+          "breakdownShort": [
+            {
+              "text": "in- (指向)",
+              "isRoot": false
+            },
+            {
+              "text": "dic (說)",
+              "isRoot": true
+            },
+            {
+              "text": "-ator (物／人)",
+              "isRoot": false
+            }
+          ],
+          "morphemes": [
+            {
+              "part": "in-",
+              "role": "字首 Prefix",
+              "meaning": "指向"
+            },
+            {
+              "part": "dic",
+              "role": "字根 Root",
+              "meaning": "說"
+            },
+            {
+              "part": "-ator",
+              "role": "字尾 Suffix",
+              "meaning": "執行者／儀器"
+            }
+          ],
+          "logic": "用來「指出並說明」現況好壞的數據或燈號，就是「指標」。",
+          "family": [
+            "indicate (v. 指出)",
+            "indication (n. 跡象)"
+          ],
+          "collocations": [
+            {
+              "en": "economic indicator",
+              "zh": "經濟指標"
+            },
+            {
+              "en": "key performance indicator (KPI)",
+              "zh": "關鍵績效指標"
+            },
+            {
+              "en": "leading indicator",
+              "zh": "領先指標"
+            }
+          ],
+          "toeicTip": "商業報告與財經新聞極高頻詞，常與 economic、leading、reliable 連用。",
+          "examples": [
+            {
+              "en": "Consumer confidence is widely viewed as a leading economic indicator.",
+              "zh": "消費者信心指數普遍被視為一項領先經濟指標。"
+            },
+            {
+              "en": "A blinking amber indicator light means the printer toner needs to be replaced.",
+              "zh": "閃爍的琥珀色指示燈代表印表機碳粉需要更換。"
+            }
+          ],
+          "questions": [
+            {
+              "id": "indicator-q1",
+              "tag": "TOEIC Part 5 財經語境",
+              "prompt": "Quarterly order volume is an important ______ of upcoming factory utilization.",
+              "options": [
+                "indicator",
+                "verdict",
+                "dictator",
+                "contractor"
+              ],
+              "answer": 0,
+              "explanation": "季度訂單量是未來工廠稼動率的重要「指標（indicator）」。"
+            },
+            {
+              "id": "indicator-q2",
+              "tag": "TOEIC Part 5 設備公告",
+              "prompt": "Check the battery ______ on the scanner before starting the warehouse inventory.",
+              "options": [
+                "indicator",
+                "indication",
+                "indicate",
+                "indicative"
+              ],
+              "answer": 0,
+              "explanation": "battery indicator 意為「電量指示燈／顯示器」。"
+            }
+          ]
+        },
+        {
+          "id": "unpredictable",
+          "num": "09",
+          "word": "unpredictable",
+          "phonetic": "[͵ʌnprɪˋdɪktəb!]",
+          "posMeaning": "adj. 無法預測的；多變的",
+          "breakdownShort": [
+            {
+              "text": "un- (不)",
+              "isRoot": false
+            },
+            {
+              "text": "pre- (預先)",
+              "isRoot": false
+            },
+            {
+              "text": "dict (說)",
+              "isRoot": true
+            },
+            {
+              "text": "-able (能……的)",
+              "isRoot": false
+            }
+          ],
+          "morphemes": [
+            {
+              "part": "un-",
+              "role": "字首 Prefix",
+              "meaning": "否定"
+            },
+            {
+              "part": "pre-",
+              "role": "字首 Prefix",
+              "meaning": "預先"
+            },
+            {
+              "part": "dict",
+              "role": "字根 Root",
+              "meaning": "說"
+            },
+            {
+              "part": "-able",
+              "role": "字尾 Suffix",
+              "meaning": "能夠……的"
+            }
+          ],
+          "logic": "不能（un-）預先（pre-）說準（dict）的，即「難以預測、變化莫測的」。",
+          "family": [
+            "predictable (adj. 可預測的)",
+            "predictability (n. 可預測性)"
+          ],
+          "collocations": [
+            {
+              "en": "unpredictable weather / market",
+              "zh": "多變的天氣／市場"
+            },
+            {
+              "en": "highly unpredictable",
+              "zh": "極難預測的"
+            },
+            {
+              "en": "due to unpredictable delays",
+              "zh": "由於無法預料的延誤"
+            }
+          ],
+          "toeicTip": "物流延誤公告、供應鏈風險管理與戶外活動通知常考詞。",
+          "examples": [
+            {
+              "en": "Because of unpredictable winter storms, freight deliveries may be delayed by two days.",
+              "zh": "由於難以預測的冬季暴風雪，貨運配送可能會延誤兩天。"
+            },
+            {
+              "en": "Currency fluctuations have made overseas sourcing costs highly unpredictable.",
+              "zh": "匯率波動使海外採購成本變得極難預測。"
+            }
+          ],
+          "questions": [
+            {
+              "id": "unpredictable-q1",
+              "tag": "TOEIC Part 5 語意題",
+              "prompt": "To guard against ______ supply shortages, the plant increased its safety stock.",
+              "options": [
+                "unpredictable",
+                "dedicated",
+                "indicative",
+                "contradictory"
+              ],
+              "answer": 0,
+              "explanation": "為防範「無法預測的（unpredictable）」供應短缺，工廠提高了安全庫存。"
+            },
+            {
+              "id": "unpredictable-q2",
+              "tag": "TOEIC Part 5 詞性題",
+              "prompt": "Shipping schedules remain ______ during peak holiday weeks.",
+              "options": [
+                "predict",
+                "prediction",
+                "unpredictable",
+                "unpredictably"
+              ],
+              "answer": 2,
+              "explanation": "連綴動詞 remain 後需接形容詞 unpredictable。"
+            }
+          ]
+        },
+        {
+          "id": "indication",
+          "num": "10",
+          "word": "indication",
+          "phonetic": "[͵ɪndəˋkeʃən]",
+          "posMeaning": "n. 跡象；徵兆；說明",
+          "breakdownShort": [
+            {
+              "text": "in- (指向)",
+              "isRoot": false
+            },
+            {
+              "text": "dic (說)",
+              "isRoot": true
+            },
+            {
+              "text": "-ation (名詞字尾)",
+              "isRoot": false
+            }
+          ],
+          "morphemes": [
+            {
+              "part": "in-",
+              "role": "字首 Prefix",
+              "meaning": "指向"
+            },
+            {
+              "part": "dic",
+              "role": "字根 Root",
+              "meaning": "說"
+            },
+            {
+              "part": "-ation",
+              "role": "字尾 Suffix",
+              "meaning": "抽象名詞"
+            }
+          ],
+          "logic": "指向某件事即將發生或存在的「跡象、線索」。",
+          "family": [
+            "indicate (v. 顯示)",
+            "indicator (n. 指標)"
+          ],
+          "collocations": [
+            {
+              "en": "show / give an indication of",
+              "zh": "顯示出……的跡象"
+            },
+            {
+              "en": "early indication",
+              "zh": "早期跡象"
+            },
+            {
+              "en": "there is every indication that...",
+              "zh": "種種跡象顯示……"
+            }
+          ],
+          "toeicTip": "必背句型：There is every indication that... / no indication of...。",
+          "examples": [
+            {
+              "en": "Early bookings give a strong indication that the trade expo will break attendance records.",
+              "zh": "早鳥預約情況強烈顯示這場貿易展將打破參觀人數紀錄。"
+            },
+            {
+              "en": "There was no indication that the server outage affected customer payment data.",
+              "zh": "沒有跡象顯示這次伺服器中斷影響了顧客的付款資料。"
+            }
+          ],
+          "questions": [
+            {
+              "id": "indication-q1",
+              "tag": "TOEIC Part 5 搭配詞",
+              "prompt": "All early sales reports show clear ______ of strong demand for the new model.",
+              "options": [
+                "indications",
+                "dictations",
+                "verdicts",
+                "jurisdictions"
+              ],
+              "answer": 0,
+              "explanation": "show clear indications of 意為「明顯顯示出……的跡象」。"
+            },
+            {
+              "id": "indication-q2",
+              "tag": "TOEIC Part 5 詞性題",
+              "prompt": "There is every ______ that the merger will receive regulatory approval next month.",
+              "options": [
+                "indicate",
+                "indicated",
+                "indication",
+                "indicative"
+              ],
+              "answer": 2,
+              "explanation": "every 後接單數可數名詞 indication。"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "root": "port",
+      "meaning": "搬運／攜帶／港口",
+      "category": "商業與契約",
+      "date": "2026-12-20",
+      "issue_no": 3,
+      "badge": "多益核心字根",
+      "title": "從港口到雲端，價值如何被送往世界？",
+      "subtitle": "串起進出口貿易、物流與職場支援的關鍵字根",
+      "keywords": [
+        "貿易",
+        "支援",
+        "機會"
+      ],
+      "tagline": "把價值帶出去，也把機會帶回來",
+      "memory_tip": "port 原意是「搬運／港口」，搭配 ex-（出）、im-（入）、trans-（跨）瞬間記住整串商貿字。",
+      "image": "",
+      "words": [
+        {
+          "id": "export",
+          "num": "01",
+          "word": "export",
+          "phonetic": "[ˋɛksport] / [ɪkˋsport]",
+          "posMeaning": "v. 出口；輸出；n. 出口品",
+          "breakdownShort": [
+            {
+              "text": "ex- (向外)",
+              "isRoot": false
+            },
+            {
+              "text": "port (搬運)",
+              "isRoot": true
+            }
+          ],
+          "morphemes": [
+            {
+              "part": "ex-",
+              "role": "字首 Prefix",
+              "meaning": "向外"
+            },
+            {
+              "part": "port",
+              "role": "字根 Root",
+              "meaning": "搬運／港口"
+            }
+          ],
+          "logic": "把商品「搬運到境外（ex-）」，就是「出口」。",
+          "family": [
+            "exporter (n. 出口商)",
+            "exportation (n. 出口業務)"
+          ],
+          "collocations": [
+            {
+              "en": "export goods to...",
+              "zh": "將商品出口至……"
+            },
+            {
+              "en": "export market / volume",
+              "zh": "出口市場／出口量"
+            },
+            {
+              "en": "export license",
+              "zh": "出口許可證"
+            }
+          ],
+          "toeicTip": "國際貿易題組核心詞；重音在前為名詞，重音在後為動詞。",
+          "examples": [
+            {
+              "en": "The manufacturer plans to export its smart appliances to Southeast Asia next spring.",
+              "zh": "該製造商計畫明年春季將智慧家電出口至東南亞。"
+            },
+            {
+              "en": "Agricultural exports grew by 12 percent following the new trade agreement.",
+              "zh": "新貿易協定生效後，農產品出口額成長了 12%。"
+            }
+          ],
+          "questions": [
+            {
+              "id": "export-q1",
+              "tag": "TOEIC Part 5 貿易語境",
+              "prompt": "To expand overseas sales, the firm obtained a license to ______ organic tea to Europe.",
+              "options": [
+                "export",
+                "support",
+                "report",
+                "deport"
+              ],
+              "answer": 0,
+              "explanation": "取得許可證將有機茶「出口（export）」到歐洲。"
+            },
+            {
+              "id": "export-q2",
+              "tag": "TOEIC Part 5 詞性題",
+              "prompt": "Taiwan remains one of the world's leading ______ of advanced semiconductor chips.",
+              "options": [
+                "export",
+                "exported",
+                "exporters",
+                "exporting"
+              ],
+              "answer": 2,
+              "explanation": "one of the world's leading 後接複數名詞 exporters（出口國／出口商）。"
+            }
+          ]
+        },
+        {
+          "id": "import",
+          "num": "02",
+          "word": "import",
+          "phonetic": "[ˋɪmport] / [ɪmˋport]",
+          "posMeaning": "v. 進口；匯入；n. 進口貨",
+          "breakdownShort": [
+            {
+              "text": "im- (向內)",
+              "isRoot": false
+            },
+            {
+              "text": "port (搬運)",
+              "isRoot": true
+            }
+          ],
+          "morphemes": [
+            {
+              "part": "im-",
+              "role": "字首 Prefix",
+              "meaning": "向內、進入"
+            },
+            {
+              "part": "port",
+              "role": "字根 Root",
+              "meaning": "搬運／港口"
+            }
+          ],
+          "logic": "把貨品或資料「搬運進來（im-）」，就是「進口、匯入」。",
+          "family": [
+            "importer (n. 進口商)",
+            "imported (adj. 進口的)"
+          ],
+          "collocations": [
+            {
+              "en": "import duties / tariffs",
+              "zh": "進口關稅"
+            },
+            {
+              "en": "imported ingredients",
+              "zh": "進口原料"
+            },
+            {
+              "en": "import data into a system",
+              "zh": "將資料匯入系統"
+            }
+          ],
+          "toeicTip": "不只考商品進口，在 IT 情境中也常考 import files/data（匯入檔案／資料）。",
+          "examples": [
+            {
+              "en": "Higher import tariffs have increased the retail price of European coffee beans.",
+              "zh": "較高的進口關稅推升了歐洲咖啡豆的零售價格。"
+            },
+            {
+              "en": "Users can import contact lists directly from a CSV file into the CRM platform.",
+              "zh": "使用者可直接將 CSV 檔案中的聯絡人清單匯入 CRM 平台。"
+            }
+          ],
+          "questions": [
+            {
+              "id": "import-q1",
+              "tag": "TOEIC Part 5 詞性題",
+              "prompt": "The bakery uses exclusively ______ butter from Normandy for its pastries.",
+              "options": [
+                "import",
+                "imported",
+                "importer",
+                "importing"
+              ],
+              "answer": 1,
+              "explanation": "修飾名詞 butter 需用過去分詞形容詞 imported（進口的）。"
+            },
+            {
+              "id": "import-q2",
+              "tag": "TOEIC Part 5 貿易語境",
+              "prompt": "Customs officials inspected the shipment to verify all ______ documentation.",
+              "options": [
+                "import",
+                "portable",
+                "portfolio",
+                "opportunity"
+              ],
+              "answer": 0,
+              "explanation": "import documentation 意為「進口報關文件」。"
+            }
+          ]
+        },
+        {
+          "id": "transport",
+          "num": "03",
+          "word": "transport",
+          "phonetic": "[trænsˋport] / [ˋtrænsport]",
+          "posMeaning": "v. 運送；運輸；n. 交通運輸",
+          "breakdownShort": [
+            {
+              "text": "trans- (跨越)",
+              "isRoot": false
+            },
+            {
+              "text": "port (搬運)",
+              "isRoot": true
+            }
+          ],
+          "morphemes": [
+            {
+              "part": "trans-",
+              "role": "字首 Prefix",
+              "meaning": "跨越、從一處到另一處"
+            },
+            {
+              "part": "port",
+              "role": "字根 Root",
+              "meaning": "搬運"
+            }
+          ],
+          "logic": "把人或貨物「跨越距離搬運過去（trans-）」，即「運輸」。",
+          "family": [
+            "transportation (n. 交通工具；運輸系統)",
+            "transporter (n. 運輸業者)"
+          ],
+          "collocations": [
+            {
+              "en": "public transportation",
+              "zh": "大眾運輸"
+            },
+            {
+              "en": "transport fragile goods",
+              "zh": "運送易碎品"
+            },
+            {
+              "en": "means of transport",
+              "zh": "交通方式"
+            }
+          ],
+          "toeicTip": "旅遊通勤與物流題組必考，注意名詞 transportation 不可數。",
+          "examples": [
+            {
+              "en": "Temperature-controlled trucks are used to transport fresh seafood to regional supermarkets.",
+              "zh": "溫控貨車用於將新鮮海鮮運送至各區超市。"
+            },
+            {
+              "en": "The hotel offers complimentary shuttle transportation to and from the airport.",
+              "zh": "飯店提供免費機場來回接駁交通服務。"
+            }
+          ],
+          "questions": [
+            {
+              "id": "transport-q1",
+              "tag": "TOEIC Part 5 物流語境",
+              "prompt": "Specialized containers are required to safely ______ precision optical equipment.",
+              "options": [
+                "transport",
+                "support",
+                "report",
+                "import"
+              ],
+              "answer": 0,
+              "explanation": "需要專用貨櫃安全「運送（transport）」精密光學設備。"
+            },
+            {
+              "id": "transport-q2",
+              "tag": "TOEIC Part 5 詞性題",
+              "prompt": "Reliable public ______ makes the new business park easy for commuters to reach.",
+              "options": [
+                "transport",
+                "transported",
+                "transportation",
+                "transporter"
+              ],
+              "answer": 2,
+              "explanation": "public transportation 為固定搭配「大眾運輸」。"
+            }
+          ]
+        },
+        {
+          "id": "portable",
+          "num": "04",
+          "word": "portable",
+          "phonetic": "[ˋportəb!]",
+          "posMeaning": "adj. 可攜式的；輕便的",
+          "breakdownShort": [
+            {
+              "text": "port (攜帶)",
+              "isRoot": true
+            },
+            {
+              "text": "-able (能夠……的)",
+              "isRoot": false
+            }
+          ],
+          "morphemes": [
+            {
+              "part": "port",
+              "role": "字根 Root",
+              "meaning": "攜帶、搬運"
+            },
+            {
+              "part": "-able",
+              "role": "字尾 Suffix",
+              "meaning": "能夠……的"
+            }
+          ],
+          "logic": "「能夠隨身攜帶（port + -able）」的，就是「便攜式、可攜式的」。",
+          "family": [
+            "portability (n. 便攜性；可攜性)"
+          ],
+          "collocations": [
+            {
+              "en": "portable charger / projector",
+              "zh": "行動電源／可攜式投影機"
+            },
+            {
+              "en": "lightweight and portable",
+              "zh": "輕巧便攜"
+            },
+            {
+              "en": "portable device",
+              "zh": "可攜式裝置"
+            }
+          ],
+          "toeicTip": "3C 電子產品廣告與商務出差設備公告超高頻形容詞。",
+          "examples": [
+            {
+              "en": "Sales representatives were issued compact, portable projectors for client site visits.",
+              "zh": "業務代表獲配精巧的可攜式投影機，供拜訪客戶現場簡報使用。"
+            },
+            {
+              "en": "The new power station is lightweight enough to be completely portable.",
+              "zh": "這款新型行動電源夠輕巧，完全便於攜帶。"
+            }
+          ],
+          "questions": [
+            {
+              "id": "portable-q1",
+              "tag": "TOEIC Part 5 產品廣告",
+              "prompt": "Designed for frequent travelers, this ______ printer fits easily inside a briefcase.",
+              "options": [
+                "portable",
+                "supportive",
+                "important",
+                "proportional"
+              ],
+              "answer": 0,
+              "explanation": "專為常出差者設計、可放進公事包的「可攜式（portable）」印表機。"
+            },
+            {
+              "id": "portable-q2",
+              "tag": "TOEIC Part 5 詞性題",
+              "prompt": "Engineers prioritized battery life and ______ when designing the field tablet.",
+              "options": [
+                "portable",
+                "portability",
+                "transport",
+                "export"
+              ],
+              "answer": 1,
+              "explanation": "and 連接兩個名詞 battery life 與 portability（便攜性）。"
+            }
+          ]
+        },
+        {
+          "id": "support",
+          "num": "05",
+          "word": "support",
+          "phonetic": "[səˋport]",
+          "posMeaning": "v. 支援；支持；n. 支援；後援",
+          "breakdownShort": [
+            {
+              "text": "sup- (在下方)",
+              "isRoot": false
+            },
+            {
+              "text": "port (搬運／托住)",
+              "isRoot": true
+            }
+          ],
+          "morphemes": [
+            {
+              "part": "sup- (sub-)",
+              "role": "字首 Prefix",
+              "meaning": "在下方"
+            },
+            {
+              "part": "port",
+              "role": "字根 Root",
+              "meaning": "托住、承載"
+            }
+          ],
+          "logic": "從下方「托住承載（sup- + port）」，就是「支撐、支持、技術支援」。",
+          "family": [
+            "supportive (adj. 支持的)",
+            "supporter (n. 支持者)"
+          ],
+          "collocations": [
+            {
+              "en": "technical / customer support",
+              "zh": "技術／客戶支援"
+            },
+            {
+              "en": "in support of...",
+              "zh": "為了支持……"
+            },
+            {
+              "en": "supporting documents",
+              "zh": "佐證文件"
+            }
+          ],
+          "toeicTip": "報帳與申請流程必考片語：supporting documents（佐證文件、憑證）。",
+          "examples": [
+            {
+              "en": "Please attach all receipts and supporting documents to your travel expense claim.",
+              "zh": "請將所有收據與佐證文件附在您的差旅報帳申請中。"
+            },
+            {
+              "en": "Our 24-hour customer support team is available via live chat and phone.",
+              "zh": "我們的 24 小時客服支援團隊可透過線上客服與電話聯繫。"
+            }
+          ],
+          "questions": [
+            {
+              "id": "support-q1",
+              "tag": "TOEIC Part 5 辦公室必考",
+              "prompt": "Applicants must submit a completed form along with ______ documents by Friday.",
+              "options": [
+                "support",
+                "supporting",
+                "supported",
+                "supporter"
+              ],
+              "answer": 1,
+              "explanation": "supporting documents 為固定商務用語「佐證文件」。"
+            },
+            {
+              "id": "support-q2",
+              "tag": "TOEIC Part 5 詞性題",
+              "prompt": "Management has been very ______ of the team's proposal to adopt flexible scheduling.",
+              "options": [
+                "support",
+                "supportive",
+                "supporter",
+                "supportively"
+              ],
+              "answer": 1,
+              "explanation": "be supportive of 意為「支持……的」。"
+            }
+          ]
+        },
+        {
+          "id": "portfolio",
+          "num": "06",
+          "word": "portfolio",
+          "phonetic": "[portˋfolɪ͵o]",
+          "posMeaning": "n. 作品集；投資組合；產品線",
+          "breakdownShort": [
+            {
+              "text": "port (攜帶)",
+              "isRoot": true
+            },
+            {
+              "text": "folio (紙頁／對開本)",
+              "isRoot": false
+            }
+          ],
+          "morphemes": [
+            {
+              "part": "port",
+              "role": "字根 Root",
+              "meaning": "攜帶"
+            },
+            {
+              "part": "folio",
+              "role": "字根 Root",
+              "meaning": "紙頁、文件夾"
+            }
+          ],
+          "logic": "用來「隨身攜帶作品或文件頁」的夾子，引申為設計師「作品集」、金融「投資組合」或公司「產品線」。",
+          "family": [
+            "investment portfolio (phr. 投資組合)",
+            "product portfolio (phr. 產品組合)"
+          ],
+          "collocations": [
+            {
+              "en": "design / writing portfolio",
+              "zh": "設計／寫作作品集"
+            },
+            {
+              "en": "diversify an investment portfolio",
+              "zh": "分散投資組合"
+            },
+            {
+              "en": "expand our product portfolio",
+              "zh": "擴展產品線"
+            }
+          ],
+          "toeicTip": "多益招募廣告（submit your resume and portfolio）與金融理財題組雙重高頻詞！",
+          "examples": [
+            {
+              "en": "Candidates for the graphic designer position should include a link to their online portfolio.",
+              "zh": "應徵平面設計師職缺者應附上個人線上作品集連結。"
+            },
+            {
+              "en": "The acquisition adds three clean-energy brands to the group's investment portfolio.",
+              "zh": "這項併購案為集團的投資組合新增了三個潔淨能源品牌。"
+            }
+          ],
+          "questions": [
+            {
+              "id": "portfolio-q1",
+              "tag": "TOEIC Part 5 招募語境",
+              "prompt": "Applicants for the senior architect role are asked to bring a ______ of recent projects.",
+              "options": [
+                "portfolio",
+                "transport",
+                "proportion",
+                "opportunity"
+              ],
+              "answer": 0,
+              "explanation": "應徵建築師被要求攜帶近期專案的「作品集（portfolio）」。"
+            },
+            {
+              "id": "portfolio-q2",
+              "tag": "TOEIC Part 5 金融語境",
+              "prompt": "Financial advisors recommend rebalancing your investment ______ once a year.",
+              "options": [
+                "portfolio",
+                "exporter",
+                "support",
+                "report"
+              ],
+              "answer": 0,
+              "explanation": "investment portfolio 意為「投資組合」。"
+            }
+          ]
+        },
+        {
+          "id": "opportunity",
+          "num": "07",
+          "word": "opportunity",
+          "phonetic": "[͵ɑpɚˋtjunətɪ]",
+          "posMeaning": "n. 機會；時機",
+          "breakdownShort": [
+            {
+              "text": "op- (朝向)",
+              "isRoot": false
+            },
+            {
+              "text": "port (港口)",
+              "isRoot": true
+            },
+            {
+              "text": "-unity (名詞字尾)",
+              "isRoot": false
+            }
+          ],
+          "morphemes": [
+            {
+              "part": "op- (ob-)",
+              "role": "字首 Prefix",
+              "meaning": "朝向"
+            },
+            {
+              "part": "port",
+              "role": "字根 Root",
+              "meaning": "港口"
+            },
+            {
+              "part": "-unity",
+              "role": "字尾 Suffix",
+              "meaning": "抽象名詞"
+            }
+          ],
+          "logic": "順風把船「吹向港口（op- + port）」，象徵天時地利的「好機會」。",
+          "family": [
+            "opportune (adj. 適時的)",
+            "equal opportunity (phr. 機會均等)"
+          ],
+          "collocations": [
+            {
+              "en": "take advantage of an opportunity",
+              "zh": "把握機會"
+            },
+            {
+              "en": "career advancement opportunities",
+              "zh": "職涯晉升機會"
+            },
+            {
+              "en": "opportunity to + V",
+              "zh": "做……的機會"
+            }
+          ],
+          "toeicTip": "人資招募與感謝信超高頻字，常接不定詞 to V 或 for + N。",
+          "examples": [
+            {
+              "en": "Thank you for giving me the opportunity to interview for the regional sales manager role.",
+              "zh": "感謝您給我機會參與區域業務經理職缺的面試。"
+            },
+            {
+              "en": "The mentorship program creates valuable networking opportunities for junior staff.",
+              "zh": "導師計畫為資淺員工創造了寶貴的人脈拓展機會。"
+            }
+          ],
+          "questions": [
+            {
+              "id": "opportunity-q1",
+              "tag": "TOEIC Part 5 搭配詞",
+              "prompt": "We encourage all employees to take ______ of this complimentary training opportunity.",
+              "options": [
+                "advantage",
+                "support",
+                "export",
+                "proportion"
+              ],
+              "answer": 0,
+              "explanation": "take advantage of an opportunity 意為「把握／善用機會」。"
+            },
+            {
+              "id": "opportunity-q2",
+              "tag": "TOEIC Part 5 職場語境",
+              "prompt": "The international trade fair offers an excellent ______ to meet potential distributors.",
+              "options": [
+                "opportunity",
+                "portfolio",
+                "proportion",
+                "transportation"
+              ],
+              "answer": 0,
+              "explanation": "提供絕佳「機會（opportunity）」認識潛在經銷商。"
+            }
+          ]
+        },
+        {
+          "id": "proportion",
+          "num": "08",
+          "word": "proportion",
+          "phonetic": "[prəˋporʃən]",
+          "posMeaning": "n. 比例；份額；規模",
+          "breakdownShort": [
+            {
+              "text": "pro- (向前／依照)",
+              "isRoot": false
+            },
+            {
+              "text": "port (份額／分配)",
+              "isRoot": true
+            },
+            {
+              "text": "-ion (名詞字尾)",
+              "isRoot": false
+            }
+          ],
+          "morphemes": [
+            {
+              "part": "pro-",
+              "role": "字首 Prefix",
+              "meaning": "依照、相對於"
+            },
+            {
+              "part": "port",
+              "role": "字根 Root",
+              "meaning": "份額"
+            },
+            {
+              "part": "-ion",
+              "role": "字尾 Suffix",
+              "meaning": "名詞字尾"
+            }
+          ],
+          "logic": "各部分相對於整體所占的「份額」，即「比例」。",
+          "family": [
+            "proportional (adj. 成比例的)",
+            "proportionately (adv. 按比例地)",
+            "in proportion to (phr. 與……成比例)"
+          ],
+          "collocations": [
+            {
+              "en": "a large / significant proportion of",
+              "zh": "很大比例的……"
+            },
+            {
+              "en": "in proportion to",
+              "zh": "與……成比例"
+            },
+            {
+              "en": "out of proportion",
+              "zh": "不成比例"
+            }
+          ],
+          "toeicTip": "財報與統計圖表閱讀題常考 a significant proportion of（相當大比例的）。",
+          "examples": [
+            {
+              "en": "A large proportion of our annual budget is allocated to software development.",
+              "zh": "我們年度預算中有很大一部分比例分配給軟體開發。"
+            },
+            {
+              "en": "Bonus payouts are calculated in proportion to each department's revenue growth.",
+              "zh": "獎金發放是依據各部門營收成長比例計算。"
+            }
+          ],
+          "questions": [
+            {
+              "id": "proportion-q1",
+              "tag": "TOEIC Part 5 介系詞搭配",
+              "prompt": "Shipping fees are charged in proportion ______ the total weight of the parcel.",
+              "options": [
+                "to",
+                "for",
+                "at",
+                "by"
+              ],
+              "answer": 0,
+              "explanation": "in proportion to 為固定片語，意為「與……成比例」。"
+            },
+            {
+              "id": "proportion-q2",
+              "tag": "TOEIC Part 5 數據語境",
+              "prompt": "A growing ______ of retail shoppers now research products on mobile apps before buying.",
+              "options": [
+                "proportion",
+                "portfolio",
+                "porter",
+                "export"
+              ],
+              "answer": 0,
+              "explanation": "a growing proportion of 意為「越來越高比例的……」。"
+            }
+          ]
+        },
+        {
+          "id": "report",
+          "num": "09",
+          "word": "report",
+          "phonetic": "[rɪˋport]",
+          "posMeaning": "n. 報告；報導；v. 報告；報到",
+          "breakdownShort": [
+            {
+              "text": "re- (帶回)",
+              "isRoot": false
+            },
+            {
+              "text": "port (搬運)",
+              "isRoot": true
+            }
+          ],
+          "morphemes": [
+            {
+              "part": "re-",
+              "role": "字首 Prefix",
+              "meaning": "帶回、往回"
+            },
+            {
+              "part": "port",
+              "role": "字根 Root",
+              "meaning": "搬運"
+            }
+          ],
+          "logic": "把前線觀察到的消息「帶回來（re- + port）」，就是「回報、報告」，職場中也指「向主管報到／隸屬於」。",
+          "family": [
+            "reporter (n. 記者)",
+            "reportedly (adv. 據報導)"
+          ],
+          "collocations": [
+            {
+              "en": "report directly to + 主管",
+              "zh": "直接向……匯報／隸屬於"
+            },
+            {
+              "en": "annual / quarterly report",
+              "zh": "年度／季度報告"
+            },
+            {
+              "en": "report to work",
+              "zh": "到職報到"
+            }
+          ],
+          "toeicTip": "組織架構與職缺說明必考：report directly to the VP（直接向副總匯報）。",
+          "examples": [
+            {
+              "en": "The new marketing coordinator will report directly to the Director of Communications.",
+              "zh": "新任行銷專員將直接向公關傳播總監匯報。"
+            },
+            {
+              "en": "All department heads must submit their quarterly budget reports by next Monday.",
+              "zh": "所有部門主管須於下週一前提交季度預算報告。"
+            }
+          ],
+          "questions": [
+            {
+              "id": "report-q1",
+              "tag": "TOEIC Part 5 職場用法",
+              "prompt": "In her new role, Ms. Chen will report directly ______ the Chief Operating Officer.",
+              "options": [
+                "to",
+                "at",
+                "with",
+                "for"
+              ],
+              "answer": 0,
+              "explanation": "report directly to + 主管，意為「直接向……匯報」。"
+            },
+            {
+              "id": "report-q2",
+              "tag": "TOEIC Part 5 副詞題",
+              "prompt": "The rival retailer is ______ planning to open three flagship stores in Osaka.",
+              "options": [
+                "report",
+                "reported",
+                "reportedly",
+                "reporting"
+              ],
+              "answer": 2,
+              "explanation": "空格修飾動詞 planning，用副詞 reportedly（據報導）。"
+            }
+          ]
+        },
+        {
+          "id": "important",
+          "num": "10",
+          "word": "important",
+          "phonetic": "[ɪmˋportənt]",
+          "posMeaning": "adj. 重要的；重大的",
+          "breakdownShort": [
+            {
+              "text": "im- (進入)",
+              "isRoot": false
+            },
+            {
+              "text": "port (攜帶／意義)",
+              "isRoot": true
+            },
+            {
+              "text": "-ant (形容詞字尾)",
+              "isRoot": false
+            }
+          ],
+          "morphemes": [
+            {
+              "part": "im-",
+              "role": "字首 Prefix",
+              "meaning": "向內"
+            },
+            {
+              "part": "port",
+              "role": "字根 Root",
+              "meaning": "承載重量／意義"
+            },
+            {
+              "part": "-ant",
+              "role": "字尾 Suffix",
+              "meaning": "形容詞字尾"
+            }
+          ],
+          "logic": "內在「承載著重大份量」的，就是「重要的」。",
+          "family": [
+            "importance (n. 重要性)",
+            "importantly (adv. 重要地)"
+          ],
+          "collocations": [
+            {
+              "en": "play an important role in",
+              "zh": "在……扮演重要角色"
+            },
+            {
+              "en": "of great importance",
+              "zh": "極為重要"
+            },
+            {
+              "en": "more importantly",
+              "zh": "更重要的是"
+            }
+          ],
+          "toeicTip": "常考名詞轉化結構：be of great importance (= be very important)。",
+          "examples": [
+            {
+              "en": "Clear communication plays an important role in keeping cross-functional projects on schedule.",
+              "zh": "清晰的溝通在確保跨部門專案如期推進上扮演重要角色。"
+            },
+            {
+              "en": "The CEO emphasized the importance of maintaining strict quality control standards.",
+              "zh": "執行長強調維持嚴格品管標準的重要性。"
+            }
+          ],
+          "questions": [
+            {
+              "id": "important-q1",
+              "tag": "TOEIC Part 5 詞性題",
+              "prompt": "Data security is of utmost ______ to our enterprise cloud clients.",
+              "options": [
+                "important",
+                "importance",
+                "importantly",
+                "import"
+              ],
+              "answer": 1,
+              "explanation": "of utmost + 名詞（importance）= extremely important。"
+            },
+            {
+              "id": "important-q2",
+              "tag": "TOEIC Part 5 轉折副詞",
+              "prompt": "The new model is faster and, more ______, consumes 30 percent less energy.",
+              "options": [
+                "important",
+                "importance",
+                "importantly",
+                "imported"
+              ],
+              "answer": 2,
+              "explanation": "more importantly 為固定插入副詞片語「更重要的是」。"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "root": "vis",
+      "meaning": "看／檢視",
+      "category": "認知與觀察",
+      "date": "2026-12-20",
+      "issue_no": 4,
+      "badge": "多益核心字根",
+      "title": "主管說「再看一下」，背後藏著哪些職場動作？",
+      "subtitle": "從修訂合約、督導團隊到遠見規劃，一次精通 vis 字族",
+      "keywords": [
+        "修訂",
+        "督導",
+        "遠見"
+      ],
+      "tagline": "看得清細節，也看得見遠方",
+      "memory_tip": "vis/vid 都是「看」：re-vis（再看→修訂）、super-vis（從上看→監督）、ad-vis（看清楚給意見→建議）。",
+      "image": "",
+      "words": [
+        {
+          "id": "revise",
+          "num": "01",
+          "word": "revise",
+          "phonetic": "[rɪˋvaɪz]",
+          "posMeaning": "v. 修訂；修改；校訂",
+          "breakdownShort": [
+            {
+              "text": "re- (再次)",
+              "isRoot": false
+            },
+            {
+              "text": "vis (看)",
+              "isRoot": true
+            }
+          ],
+          "morphemes": [
+            {
+              "part": "re-",
+              "role": "字首 Prefix",
+              "meaning": "再次"
+            },
+            {
+              "part": "vis",
+              "role": "字根 Root",
+              "meaning": "看"
+            }
+          ],
+          "logic": "回頭「再看一次（re- + vis）」並修正錯誤，就是「修訂」。",
+          "family": [
+            "revision (n. 修訂版；修改)",
+            "revised (adj. 修訂後的)"
+          ],
+          "collocations": [
+            {
+              "en": "revise a draft / budget / schedule",
+              "zh": "修訂草稿／預算／時程"
+            },
+            {
+              "en": "revised edition / policy",
+              "zh": "修訂版／修訂後的政策"
+            },
+            {
+              "en": "undergo revision",
+              "zh": "進行修訂"
+            }
+          ],
+          "toeicTip": "多益辦公郵件出現率前十名！看到 revised schedule / revised contract 要立刻反應「修訂版」。",
+          "examples": [
+            {
+              "en": "Please review the revised project timeline before tomorrow's kickoff meeting.",
+              "zh": "請在明天的專案啟動會議前檢視修訂後的專案時程。"
+            },
+            {
+              "en": "The legal team had to revise several clauses in the vendor agreement.",
+              "zh": "法務團隊不得不修訂供應商協議中的幾項條款。"
+            }
+          ],
+          "questions": [
+            {
+              "id": "revise-q1",
+              "tag": "TOEIC Part 5 詞性題",
+              "prompt": "All staff should download the ______ employee handbook from the intranet.",
+              "options": [
+                "revise",
+                "revised",
+                "revision",
+                "revising"
+              ],
+              "answer": 1,
+              "explanation": "修飾名詞 handbook 需用過去分詞形容詞 revised（修訂後的）。"
+            },
+            {
+              "id": "revise-q2",
+              "tag": "TOEIC Part 5 語意題",
+              "prompt": "Based on client feedback, the agency will ______ the advertising proposal by Friday.",
+              "options": [
+                "revise",
+                "supervise",
+                "improvise",
+                "provide"
+              ],
+              "answer": 0,
+              "explanation": "根據客戶回饋「修訂（revise）」廣告提案。"
+            }
+          ]
+        },
+        {
+          "id": "supervise",
+          "num": "02",
+          "word": "supervise",
+          "phonetic": "[ˋsupɚ͵vaɪz]",
+          "posMeaning": "v. 監督；督導；管理",
+          "breakdownShort": [
+            {
+              "text": "super- (在上方)",
+              "isRoot": false
+            },
+            {
+              "text": "vis (看)",
+              "isRoot": true
+            }
+          ],
+          "morphemes": [
+            {
+              "part": "super-",
+              "role": "字首 Prefix",
+              "meaning": "在上方、高於"
+            },
+            {
+              "part": "vis",
+              "role": "字根 Root",
+              "meaning": "看"
+            }
+          ],
+          "logic": "站在高處「從上方看著（super- + vis）」確保運作順利，就是「監督、督導」。",
+          "family": [
+            "supervisor (n. 主管；督導)",
+            "supervision (n. 監督；管理)"
+          ],
+          "collocations": [
+            {
+              "en": "under the supervision of...",
+              "zh": "在……的督導下"
+            },
+            {
+              "en": "supervise a team of 15",
+              "zh": "督導 15 人團隊"
+            },
+            {
+              "en": "direct supervisor",
+              "zh": "直屬主管"
+            }
+          ],
+          "toeicTip": "人資與職場管理必考三連星：supervise (v.)、supervisor (n. 人)、supervision (n. 動作)。",
+          "examples": [
+            {
+              "en": "Mr. Wu will supervise the installation of the new assembly line next week.",
+              "zh": "吳先生下週將督導新組裝線的安裝作業。"
+            },
+            {
+              "en": "Interns complete their assignments under the close supervision of senior engineers.",
+              "zh": "實習生在資深工程師的密切督導下完成任務。"
+            }
+          ],
+          "questions": [
+            {
+              "id": "supervise-q1",
+              "tag": "TOEIC Part 5 詞性辨析",
+              "prompt": "New hires work under the direct ______ of a regional branch manager.",
+              "options": [
+                "supervise",
+                "supervisor",
+                "supervision",
+                "supervisory"
+              ],
+              "answer": 2,
+              "explanation": "under the direct supervision of 為固定片語「在……直接督導下」。"
+            },
+            {
+              "id": "supervise-q2",
+              "tag": "TOEIC Part 5 職場語境",
+              "prompt": "Please obtain approval from your immediate ______ before booking international flights.",
+              "options": [
+                "supervisor",
+                "supervision",
+                "revision",
+                "vision"
+              ],
+              "answer": 0,
+              "explanation": "immediate supervisor 意為「直屬主管」。"
+            }
+          ]
+        },
+        {
+          "id": "advise",
+          "num": "03",
+          "word": "advise",
+          "phonetic": "[ədˋvaɪz]",
+          "posMeaning": "v. 建議；勸告；通知",
+          "breakdownShort": [
+            {
+              "text": "ad- (朝向)",
+              "isRoot": false
+            },
+            {
+              "text": "vis (看)",
+              "isRoot": true
+            }
+          ],
+          "morphemes": [
+            {
+              "part": "ad-",
+              "role": "字首 Prefix",
+              "meaning": "朝向"
+            },
+            {
+              "part": "vis",
+              "role": "字根 Root",
+              "meaning": "看、審視"
+            }
+          ],
+          "logic": "幫別人「看清楚局勢」並給出方向，即「建議、通知」。",
+          "family": [
+            "advice (n. 不可數，建議)",
+            "advisor (n. 顧問)",
+            "advisory (adj. 顧問的；n. 公告)"
+          ],
+          "collocations": [
+            {
+              "en": "advise someone to do sth.",
+              "zh": "建議某人做某事"
+            },
+            {
+              "en": "please be advised that...",
+              "zh": "謹此通知……（正式公告）"
+            },
+            {
+              "en": "seek financial advice",
+              "zh": "尋求財務建議"
+            }
+          ],
+          "toeicTip": "超重要商務句型：Please be advised that... 意為「謹此通知（並非建議）」！且名詞 advice 不可數。",
+          "examples": [
+            {
+              "en": "Please be advised that the parking garage will close at 8:00 P.M. for cleaning.",
+              "zh": "謹此通知，停車場將於今晚 8 點關閉進行清潔。"
+            },
+            {
+              "en": "Our tax advisor recommended restructuring the subsidiary before year-end.",
+              "zh": "我們的稅務顧問建議在年底前重整子公司架構。"
+            }
+          ],
+          "questions": [
+            {
+              "id": "advise-q1",
+              "tag": "TOEIC Part 5 公告句型",
+              "prompt": "Passengers are ______ to arrive at the terminal at least two hours prior to departure.",
+              "options": [
+                "advised",
+                "advice",
+                "advisory",
+                "advisor"
+              ],
+              "answer": 0,
+              "explanation": "be advised to V 意為「被建議／請務必……」。"
+            },
+            {
+              "id": "advise-q2",
+              "tag": "TOEIC Part 5 詞性陷阱",
+              "prompt": "The consultant offered practical ______ on reducing warehouse operating costs.",
+              "options": [
+                "advise",
+                "advice",
+                "advices",
+                "advising"
+              ],
+              "answer": 1,
+              "explanation": "advice 為不可數名詞，不可加 s。"
+            }
+          ]
+        },
+        {
+          "id": "visible",
+          "num": "04",
+          "word": "visible",
+          "phonetic": "[ˋvɪzəb!]",
+          "posMeaning": "adj. 看得見的；明顯的",
+          "breakdownShort": [
+            {
+              "text": "vis (看)",
+              "isRoot": true
+            },
+            {
+              "text": "-ible (能……的)",
+              "isRoot": false
+            }
+          ],
+          "morphemes": [
+            {
+              "part": "vis",
+              "role": "字根 Root",
+              "meaning": "看"
+            },
+            {
+              "part": "-ible",
+              "role": "字尾 Suffix",
+              "meaning": "能夠被……的"
+            }
+          ],
+          "logic": "「能夠被看見的（vis + -ible）」，引申為「明顯可見的」。",
+          "family": [
+            "visibility (n. 能見度；曝光度)",
+            "invisible (adj. 看不見的)",
+            "visibly (adv. 明顯地)"
+          ],
+          "collocations": [
+            {
+              "en": "clearly visible",
+              "zh": "清晰可見"
+            },
+            {
+              "en": "increase brand visibility",
+              "zh": "提高品牌能見度"
+            },
+            {
+              "en": "visible progress / wear",
+              "zh": "明顯進展／可見磨損"
+            }
+          ],
+          "toeicTip": "行銷題組常考名詞 visibility（品牌能見度／曝光度），安全公告常考 visibly/visible。",
+          "examples": [
+            {
+              "en": "Security badges must remain clearly visible at all times inside the headquarters.",
+              "zh": "在總部大樓內，安全識別證必須隨時保持清晰可見。"
+            },
+            {
+              "en": "Sponsoring the marathon significantly increased the brand's visibility among young adults.",
+              "zh": "贊助馬拉松大幅提升了品牌在年輕族群中的能見度。"
+            }
+          ],
+          "questions": [
+            {
+              "id": "visible-q1",
+              "tag": "TOEIC Part 5 詞性題",
+              "prompt": "The new billboard campaign is aimed at boosting brand ______ across the city.",
+              "options": [
+                "visible",
+                "visibly",
+                "visibility",
+                "vision"
+              ],
+              "answer": 2,
+              "explanation": "boosting brand 後需接名詞 visibility（能見度）。"
+            },
+            {
+              "id": "visible-q2",
+              "tag": "TOEIC Part 5 安全公告",
+              "prompt": "All emergency exit signs must be clearly ______ from every aisle.",
+              "options": [
+                "visible",
+                "visibility",
+                "revise",
+                "advisory"
+              ],
+              "answer": 0,
+              "explanation": "be clearly visible 意為「清晰可見」。"
+            }
+          ]
+        },
+        {
+          "id": "vision",
+          "num": "05",
+          "word": "vision",
+          "phonetic": "[ˋvɪʒən]",
+          "posMeaning": "n. 願景；遠見；視力",
+          "breakdownShort": [
+            {
+              "text": "vis (看)",
+              "isRoot": true
+            },
+            {
+              "text": "-ion (名詞字尾)",
+              "isRoot": false
+            }
+          ],
+          "morphemes": [
+            {
+              "part": "vis",
+              "role": "字根 Root",
+              "meaning": "看"
+            },
+            {
+              "part": "-ion",
+              "role": "字尾 Suffix",
+              "meaning": "名詞字尾"
+            }
+          ],
+          "logic": "能「看見未來藍圖」的眼光，就是企業的「願景、遠見」。",
+          "family": [
+            "visionary (adj. 有遠見的；n. 遠見家)",
+            "envision (v. 設想；展望)"
+          ],
+          "collocations": [
+            {
+              "en": "long-term vision",
+              "zh": "長期願景"
+            },
+            {
+              "en": "share a common vision",
+              "zh": "擁有共同願景"
+            },
+            {
+              "en": "visionary leadership",
+              "zh": "具遠見的領導力"
+            }
+          ],
+          "toeicTip": "企業年報、執行長致詞與公司簡介必考詞。",
+          "examples": [
+            {
+              "en": "In her keynote speech, the CEO outlined her five-year vision for clean mobility.",
+              "zh": "執行長在主題演講中勾勒了她對潔淨移動的五年願景。"
+            },
+            {
+              "en": "The founder's visionary approach helped the small workshop grow into a global brand.",
+              "zh": "創辦人具遠見的策略幫助這間小工坊成長為全球品牌。"
+            }
+          ],
+          "questions": [
+            {
+              "id": "vision-q1",
+              "tag": "TOEIC Part 5 企業語境",
+              "prompt": "The board praised the president for his clear long-term ______ for the company.",
+              "options": [
+                "vision",
+                "revision",
+                "provision",
+                "supervision"
+              ],
+              "answer": 0,
+              "explanation": "clear long-term vision 意為「清晰的長期願景」。"
+            },
+            {
+              "id": "vision-q2",
+              "tag": "TOEIC Part 5 詞性題",
+              "prompt": "Her ______ leadership transformed the struggling division into our top earner.",
+              "options": [
+                "vision",
+                "visionary",
+                "visible",
+                "visibly"
+              ],
+              "answer": 1,
+              "explanation": "修飾 leadership 需用形容詞 visionary（具遠見的）。"
+            }
+          ]
+        },
+        {
+          "id": "provision",
+          "num": "06",
+          "word": "provision",
+          "phonetic": "[prəˋvɪʒən]",
+          "posMeaning": "n. 條款；規定；供應；準備",
+          "breakdownShort": [
+            {
+              "text": "pro- (預先)",
+              "isRoot": false
+            },
+            {
+              "text": "vis (看)",
+              "isRoot": true
+            },
+            {
+              "text": "-ion (名詞字尾)",
+              "isRoot": false
+            }
+          ],
+          "morphemes": [
+            {
+              "part": "pro-",
+              "role": "字首 Prefix",
+              "meaning": "預先、在前"
+            },
+            {
+              "part": "vis",
+              "role": "字根 Root",
+              "meaning": "看"
+            },
+            {
+              "part": "-ion",
+              "role": "字尾 Suffix",
+              "meaning": "名詞字尾"
+            }
+          ],
+          "logic": "預先看到未來需求而做好「準備、供應」，在合約法律中更指預先寫好的「條款、規定」。",
+          "family": [
+            "provide (v. 提供)",
+            "provisional (adj. 臨時的；暫定的)"
+          ],
+          "collocations": [
+            {
+              "en": "contract provisions",
+              "zh": "合約條款"
+            },
+            {
+              "en": "make provision for...",
+              "zh": "為……預做準備"
+            },
+            {
+              "en": "provisional approval",
+              "zh": "暫定核准"
+            }
+          ],
+          "toeicTip": "多益 800+ 高頻詞！看到 provision 在合約文章中通常指「條款（= clause）」。",
+          "examples": [
+            {
+              "en": "The lease includes a provision allowing tenants to renew for an additional year.",
+              "zh": "租約中包含一項條款，允許承租人再續約一年。"
+            },
+            {
+              "en": "The committee granted provisional approval pending the final safety inspection.",
+              "zh": "委員會在最終安全檢查完成前給予暫定核准。"
+            }
+          ],
+          "questions": [
+            {
+              "id": "provision-q1",
+              "tag": "TOEIC Part 5 合約語境",
+              "prompt": "Under the ______ of the warranty, defective parts will be replaced free of charge.",
+              "options": [
+                "provisions",
+                "revisions",
+                "visions",
+                "advisors"
+              ],
+              "answer": 0,
+              "explanation": "under the provisions of the warranty 意為「依據保固條款」。"
+            },
+            {
+              "id": "provision-q2",
+              "tag": "TOEIC Part 5 詞性題",
+              "prompt": "Please note that the conference schedule posted online is still ______.",
+              "options": [
+                "provide",
+                "provision",
+                "provisional",
+                "provisionally"
+              ],
+              "answer": 2,
+              "explanation": "be 動詞後接形容詞 provisional（暫定的）。"
+            }
+          ]
+        },
+        {
+          "id": "improvise",
+          "num": "07",
+          "word": "improvise",
+          "phonetic": "[ˋɪmprə͵vaɪz]",
+          "posMeaning": "v. 即興發揮；臨時應變",
+          "breakdownShort": [
+            {
+              "text": "im- (不)",
+              "isRoot": false
+            },
+            {
+              "text": "pro- (預先)",
+              "isRoot": false
+            },
+            {
+              "text": "vis (看)",
+              "isRoot": true
+            }
+          ],
+          "morphemes": [
+            {
+              "part": "im-",
+              "role": "字首 Prefix",
+              "meaning": "否定"
+            },
+            {
+              "part": "pro-",
+              "role": "字首 Prefix",
+              "meaning": "預先"
+            },
+            {
+              "part": "vis",
+              "role": "字根 Root",
+              "meaning": "看"
+            }
+          ],
+          "logic": "沒有（im-）預先（pro-）看到或準備好，現場直接應變，就是「即興發揮、臨時湊合」。",
+          "family": [
+            "improvisation (n. 即興創作；臨機應變)"
+          ],
+          "collocations": [
+            {
+              "en": "improvise a solution",
+              "zh": "臨時想出解決方案"
+            },
+            {
+              "en": "improvise during a presentation",
+              "zh": "在簡報中即興發揮"
+            }
+          ],
+          "toeicTip": "職場突發狀況（簡報檔案打不開、講者缺席）與藝術表演情境常見詞。",
+          "examples": [
+            {
+              "en": "When the projector failed, the presenter had to improvise using only the whiteboard.",
+              "zh": "投影機故障時，簡報者只好只用白板臨機應變。"
+            },
+            {
+              "en": "Good moderators know how to improvise when a panel discussion runs behind schedule.",
+              "zh": "優秀的主持人懂得在座談會延誤時臨機應變。"
+            }
+          ],
+          "questions": [
+            {
+              "id": "improvise-q1",
+              "tag": "TOEIC Part 5 職場應變",
+              "prompt": "Because the demo unit arrived late, the sales team had to ______ during the pitch.",
+              "options": [
+                "improvise",
+                "supervise",
+                "revise",
+                "advise"
+              ],
+              "answer": 0,
+              "explanation": "展示機遲到，業務團隊只好在提案時「臨機應變（improvise）」。"
+            },
+            {
+              "id": "improvise-q2",
+              "tag": "TOEIC Part 5 詞性題",
+              "prompt": "Her calm ______ saved the live broadcast after the teleprompter froze.",
+              "options": [
+                "improvise",
+                "improvised",
+                "improvisation",
+                "improvising"
+              ],
+              "answer": 2,
+              "explanation": "calm 後需接名詞 improvisation（臨機應變）。"
+            }
+          ]
+        },
+        {
+          "id": "supervisor",
+          "num": "08",
+          "word": "supervisor",
+          "phonetic": "[ˋsupɚ͵vaɪzɚ]",
+          "posMeaning": "n. 主管；督導；管理員",
+          "breakdownShort": [
+            {
+              "text": "super- (在上方)",
+              "isRoot": false
+            },
+            {
+              "text": "vis (看)",
+              "isRoot": true
+            },
+            {
+              "text": "-or (人)",
+              "isRoot": false
+            }
+          ],
+          "morphemes": [
+            {
+              "part": "super-",
+              "role": "字首 Prefix",
+              "meaning": "在上方"
+            },
+            {
+              "part": "vis",
+              "role": "字根 Root",
+              "meaning": "看"
+            },
+            {
+              "part": "-or",
+              "role": "字尾 Suffix",
+              "meaning": "人"
+            }
+          ],
+          "logic": "從上方看顧團隊並負責指導的人，即「主管、督導」。",
+          "family": [
+            "supervise (v. 督導)",
+            "supervisory (adj. 監督的；管理職的)"
+          ],
+          "collocations": [
+            {
+              "en": "immediate / direct supervisor",
+              "zh": "直屬主管"
+            },
+            {
+              "en": "shift supervisor",
+              "zh": "輪班主管"
+            },
+            {
+              "en": "supervisory experience",
+              "zh": "管理／督導經驗"
+            }
+          ],
+          "toeicTip": "履歷與求職公告超高頻：at least 3 years of supervisory experience（至少三年管理經驗）。",
+          "examples": [
+            {
+              "en": "All overtime requests must be signed by your shift supervisor in advance.",
+              "zh": "所有加班申請必須事先由您的輪班主管簽核。"
+            },
+            {
+              "en": "Applicants with prior supervisory experience in hospitality will be given priority.",
+              "zh": "具備餐旅業管理經驗的應徵者將優先錄取。"
+            }
+          ],
+          "questions": [
+            {
+              "id": "supervisor-q1",
+              "tag": "TOEIC Part 5 招募條件",
+              "prompt": "The ideal candidate should have five years of ______ experience in logistics.",
+              "options": [
+                "supervise",
+                "supervisor",
+                "supervision",
+                "supervisory"
+              ],
+              "answer": 3,
+              "explanation": "修飾 experience 需用形容詞 supervisory（管理／督導的）。"
+            },
+            {
+              "id": "supervisor-q2",
+              "tag": "TOEIC Part 5 辦公流程",
+              "prompt": "If you need to adjust your shift, notify your floor ______ by Tuesday.",
+              "options": [
+                "supervisor",
+                "advisor",
+                "vision",
+                "revision"
+              ],
+              "answer": 0,
+              "explanation": "floor supervisor 意為「現場／樓層主管」。"
+            }
+          ]
+        },
+        {
+          "id": "revision",
+          "num": "09",
+          "word": "revision",
+          "phonetic": "[rɪˋvɪʒən]",
+          "posMeaning": "n. 修訂；修正版；複習",
+          "breakdownShort": [
+            {
+              "text": "re- (再次)",
+              "isRoot": false
+            },
+            {
+              "text": "vis (看)",
+              "isRoot": true
+            },
+            {
+              "text": "-ion (名詞字尾)",
+              "isRoot": false
+            }
+          ],
+          "morphemes": [
+            {
+              "part": "re-",
+              "role": "字首 Prefix",
+              "meaning": "再次"
+            },
+            {
+              "part": "vis",
+              "role": "字根 Root",
+              "meaning": "看"
+            },
+            {
+              "part": "-ion",
+              "role": "字尾 Suffix",
+              "meaning": "名詞字尾"
+            }
+          ],
+          "logic": "再次檢視後所做的「修改、修訂版本」。",
+          "family": [
+            "revise (v. 修訂)",
+            "revised (adj. 修訂後的)"
+          ],
+          "collocations": [
+            {
+              "en": "minor / major revisions",
+              "zh": "小幅／大幅修訂"
+            },
+            {
+              "en": "subject to revision",
+              "zh": "可能會有變動／修訂"
+            },
+            {
+              "en": "make revisions to...",
+              "zh": "對……進行修訂"
+            }
+          ],
+          "toeicTip": "必背片語：subject to revision（可能會調整／修訂），常出現在報價單與行程表註腳！",
+          "examples": [
+            {
+              "en": "After several minor revisions, the annual report is finally ready for printing.",
+              "zh": "經過幾次小幅修訂後，年報終於可以送印了。"
+            },
+            {
+              "en": "All workshop times listed in this brochure are subject to revision without notice.",
+              "zh": "本手冊所列之所有工作坊時間如有變動，恕不另行通知。"
+            }
+          ],
+          "questions": [
+            {
+              "id": "revision-q1",
+              "tag": "TOEIC Part 5 固定片語",
+              "prompt": "The preliminary budget figures are still subject to ______ prior to board approval.",
+              "options": [
+                "revision",
+                "vision",
+                "supervision",
+                "advisor"
+              ],
+              "answer": 0,
+              "explanation": "subject to revision 意為「仍可能修訂」。"
+            },
+            {
+              "id": "revision-q2",
+              "tag": "TOEIC Part 5 動詞搭配",
+              "prompt": "The editor asked the writer to ______ a few revisions to the opening paragraph.",
+              "options": [
+                "make",
+                "do",
+                "sign",
+                "take"
+              ],
+              "answer": 0,
+              "explanation": "make revisions to... 為固定搭配「對……進行修訂」。"
+            }
+          ]
+        },
+        {
+          "id": "advisory",
+          "num": "10",
+          "word": "advisory",
+          "phonetic": "[ədˋvaɪzərɪ]",
+          "posMeaning": "adj. 顧問的；諮詢的；n. 警告公告",
+          "breakdownShort": [
+            {
+              "text": "ad- (朝向)",
+              "isRoot": false
+            },
+            {
+              "text": "vis (看)",
+              "isRoot": true
+            },
+            {
+              "text": "-ory (形容詞／名詞字尾)",
+              "isRoot": false
+            }
+          ],
+          "morphemes": [
+            {
+              "part": "ad-",
+              "role": "字首 Prefix",
+              "meaning": "朝向"
+            },
+            {
+              "part": "vis",
+              "role": "字根 Root",
+              "meaning": "看"
+            },
+            {
+              "part": "-ory",
+              "role": "字尾 Suffix",
+              "meaning": "……性質的"
+            }
+          ],
+          "logic": "提供專業意見的「諮詢／顧問（委員會）」，或官方發布的「旅遊／氣象警示公告」。",
+          "family": [
+            "advise (v. 建議)",
+            "advisor (n. 顧問)"
+          ],
+          "collocations": [
+            {
+              "en": "advisory board / committee",
+              "zh": "顧問委員會"
+            },
+            {
+              "en": "travel / weather advisory",
+              "zh": "旅遊／氣象警示公告"
+            },
+            {
+              "en": "act in an advisory capacity",
+              "zh": "以顧問身分參與"
+            }
+          ],
+          "toeicTip": "企業治理（advisory board）與交通氣象公告（weather advisory）雙重高頻詞。",
+          "examples": [
+            {
+              "en": "Dr. Sato was appointed to serve on the hospital's medical advisory board.",
+              "zh": "佐藤醫師獲任命擔任該醫院的醫療顧問委員會成員。"
+            },
+            {
+              "en": "A severe weather advisory has been issued for coastal regions through Sunday evening.",
+              "zh": "沿海地區已發布持續至週日晚間的劇烈天氣警示公告。"
+            }
+          ],
+          "questions": [
+            {
+              "id": "advisory-q1",
+              "tag": "TOEIC Part 5 企業組織",
+              "prompt": "The startup invited three industry veterans to join its strategic ______ board.",
+              "options": [
+                "advise",
+                "advice",
+                "advisory",
+                "advised"
+              ],
+              "answer": 2,
+              "explanation": "advisory board 意為「顧問委員會」。"
+            },
+            {
+              "id": "advisory-q2",
+              "tag": "TOEIC Part 5 公告語境",
+              "prompt": "The airline issued a travel ______ warning passengers of possible flight delays.",
+              "options": [
+                "advisory",
+                "supervisor",
+                "revision",
+                "visibility"
+              ],
+              "answer": 0,
+              "explanation": "travel advisory 意為「旅遊警示公告」。"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "root": "struct",
+      "meaning": "建造／結構",
+      "category": "結構與建立",
+      "date": "2026-12-20",
+      "issue_no": 5,
+      "badge": "多益核心字根",
+      "title": "好團隊像好建築，從基礎設施到組織重整",
+      "subtitle": "工程、管理與教育訓練必考的 struct 構詞家族",
+      "keywords": [
+        "建設",
+        "指導",
+        "重整"
+      ],
+      "tagline": "打穩基礎，就能承載成長",
+      "memory_tip": "struct 就是「堆疊建造」：con-（共同建造）、in-（在腦中建立→指導）、re-（重建／組織重整）、ob-（擋在前面→阻礙）。",
+      "image": "",
+      "words": [
+        {
+          "id": "construct",
+          "num": "01",
+          "word": "construct",
+          "phonetic": "[kənˋstrʌkt]",
+          "posMeaning": "v. 建造；構築",
+          "breakdownShort": [
+            {
+              "text": "con- (共同)",
+              "isRoot": false
+            },
+            {
+              "text": "struct (建造)",
+              "isRoot": true
+            }
+          ],
+          "morphemes": [
+            {
+              "part": "con-",
+              "role": "字首 Prefix",
+              "meaning": "共同、一起"
+            },
+            {
+              "part": "struct",
+              "role": "字根 Root",
+              "meaning": "建造"
+            }
+          ],
+          "logic": "把材料「聚在一起堆疊建造（con- + struct）」，就是「興建、構築」。",
+          "family": [
+            "construction (n. 建築；施工)",
+            "constructive (adj. 具建設性的)"
+          ],
+          "collocations": [
+            {
+              "en": "under construction",
+              "zh": "施工中"
+            },
+            {
+              "en": "construction site / project",
+              "zh": "工地／工程專案"
+            },
+            {
+              "en": "construct a new facility",
+              "zh": "興建新設施"
+            }
+          ],
+          "toeicTip": "辦公大樓整修公告必考片語：under construction（施工中）。",
+          "examples": [
+            {
+              "en": "The city plans to construct a pedestrian bridge linking the two business districts.",
+              "zh": "市政府計畫興建一座連接兩個商業區的人行天橋。"
+            },
+            {
+              "en": "The west wing of the museum is currently closed while under construction.",
+              "zh": "博物館西翼目前因施工而暫時關閉。"
+            }
+          ],
+          "questions": [
+            {
+              "id": "construct-q1",
+              "tag": "TOEIC Part 5 固定片語",
+              "prompt": "Please use the south entrance while the main lobby is ______ construction.",
+              "options": [
+                "under",
+                "in",
+                "on",
+                "with"
+              ],
+              "answer": 0,
+              "explanation": "under construction 為固定片語「施工中」。"
+            },
+            {
+              "id": "construct-q2",
+              "tag": "TOEIC Part 5 詞性題",
+              "prompt": "The ______ of the new logistics hub is scheduled for completion in October.",
+              "options": [
+                "construct",
+                "constructed",
+                "construction",
+                "constructive"
+              ],
+              "answer": 2,
+              "explanation": "The 與 of 之間需填名詞 construction（興建工程）。"
+            }
+          ]
+        },
+        {
+          "id": "instruct",
+          "num": "02",
+          "word": "instruct",
+          "phonetic": "[ɪnˋstrʌkt]",
+          "posMeaning": "v. 指導；指示；教授",
+          "breakdownShort": [
+            {
+              "text": "in- (在裡面)",
+              "isRoot": false
+            },
+            {
+              "text": "struct (建立)",
+              "isRoot": true
+            }
+          ],
+          "morphemes": [
+            {
+              "part": "in-",
+              "role": "字首 Prefix",
+              "meaning": "進入、在內"
+            },
+            {
+              "part": "struct",
+              "role": "字根 Root",
+              "meaning": "建立"
+            }
+          ],
+          "logic": "在他人腦中「建立知識與步驟（in- + struct）」，即「指導、指示」。",
+          "family": [
+            "instruction (n. 說明；指示)",
+            "instructor (n. 講師；教練)",
+            "instructive (adj. 具啟發性的)"
+          ],
+          "collocations": [
+            {
+              "en": "follow instructions carefully",
+              "zh": "仔細遵循指示"
+            },
+            {
+              "en": "instruct someone to do sth.",
+              "zh": "指示某人做某事"
+            },
+            {
+              "en": "assembly instructions",
+              "zh": "組裝說明書"
+            }
+          ],
+          "toeicTip": "產品說明書與新人訓練常考複數名詞 instructions（操作說明）。",
+          "examples": [
+            {
+              "en": "Please read the safety instructions thoroughly before operating the machinery.",
+              "zh": "操作機器前請詳閱安全操作說明。"
+            },
+            {
+              "en": "The manager instructed the staff to back up all project files before the system update.",
+              "zh": "主管指示員工在系統更新前備份所有專案檔案。"
+            }
+          ],
+          "questions": [
+            {
+              "id": "instruct-q1",
+              "tag": "TOEIC Part 5 職場語境",
+              "prompt": "Technicians were ______ to inspect every valve prior to restarting the line.",
+              "options": [
+                "instructed",
+                "constructed",
+                "obstructed",
+                "restructured"
+              ],
+              "answer": 0,
+              "explanation": "be instructed to V 意為「奉命／被指示去做……」。"
+            },
+            {
+              "id": "instruct-q2",
+              "tag": "TOEIC Part 5 詞性題",
+              "prompt": "Step-by-step ______ are included inside the box for quick installation.",
+              "options": [
+                "instruct",
+                "instructed",
+                "instructions",
+                "instructor"
+              ],
+              "answer": 2,
+              "explanation": "動詞為複數 are，主詞需填複數名詞 instructions（說明）。"
+            }
+          ]
+        },
+        {
+          "id": "structure",
+          "num": "03",
+          "word": "structure",
+          "phonetic": "[ˋstrʌktʃɚ]",
+          "posMeaning": "n. 結構；架構；建築物；v. 組織安排",
+          "breakdownShort": [
+            {
+              "text": "struct (建造)",
+              "isRoot": true
+            },
+            {
+              "text": "-ure (名詞字尾)",
+              "isRoot": false
+            }
+          ],
+          "morphemes": [
+            {
+              "part": "struct",
+              "role": "字根 Root",
+              "meaning": "建造"
+            },
+            {
+              "part": "-ure",
+              "role": "字尾 Suffix",
+              "meaning": "狀態／結果名詞"
+            }
+          ],
+          "logic": "建造完成後的「結構、組織架構」或「建築物」。",
+          "family": [
+            "structural (adj. 結構上的)",
+            "structured (adj. 有條理的)"
+          ],
+          "collocations": [
+            {
+              "en": "pricing / salary structure",
+              "zh": "定價／薪資結構"
+            },
+            {
+              "en": "organizational structure",
+              "zh": "組織架構"
+            },
+            {
+              "en": "structural damage",
+              "zh": "結構損壞"
+            }
+          ],
+          "toeicTip": "在多益商務中常考 pricing structure（定價結構）與 organizational structure（組織架構）。",
+          "examples": [
+            {
+              "en": "The firm introduced a simplified pricing structure for enterprise software subscriptions.",
+              "zh": "公司為企業軟體訂閱推出更精簡的定價結構。"
+            },
+            {
+              "en": "Inspectors checked the warehouse for any structural damage after the typhoon.",
+              "zh": "颱風過後，檢驗人員檢查倉庫是否有任何結構損壞。"
+            }
+          ],
+          "questions": [
+            {
+              "id": "structure-q1",
+              "tag": "TOEIC Part 5 詞性題",
+              "prompt": "An engineering audit revealed no ______ flaws in the historic bridge.",
+              "options": [
+                "structure",
+                "structural",
+                "structured",
+                "structuring"
+              ],
+              "answer": 1,
+              "explanation": "修飾名詞 flaws 需用形容詞 structural（結構上的）。"
+            },
+            {
+              "id": "structure-q2",
+              "tag": "TOEIC Part 5 商務語境",
+              "prompt": "The HR department is reviewing our bonus ______ to improve employee retention.",
+              "options": [
+                "structure",
+                "instructor",
+                "obstruction",
+                "destruction"
+              ],
+              "answer": 0,
+              "explanation": "bonus structure 意為「獎金結構」。"
+            }
+          ]
+        },
+        {
+          "id": "infrastructure",
+          "num": "04",
+          "word": "infrastructure",
+          "phonetic": "[ˋɪnfrə͵strʌktʃɚ]",
+          "posMeaning": "n. 基礎設施；底層架構",
+          "breakdownShort": [
+            {
+              "text": "infra- (在下方)",
+              "isRoot": false
+            },
+            {
+              "text": "struct (建造)",
+              "isRoot": true
+            },
+            {
+              "text": "-ure (名詞字尾)",
+              "isRoot": false
+            }
+          ],
+          "morphemes": [
+            {
+              "part": "infra-",
+              "role": "字首 Prefix",
+              "meaning": "在下方、底層"
+            },
+            {
+              "part": "struct",
+              "role": "字根 Root",
+              "meaning": "建造"
+            },
+            {
+              "part": "-ure",
+              "role": "字尾 Suffix",
+              "meaning": "名詞字尾"
+            }
+          ],
+          "logic": "支撐城市或企業運作的「底層（infra-）建設」，如交通、電力或雲端 IT 基礎設施。",
+          "family": [
+            "IT infrastructure (phr. 資訊基礎設施)",
+            "public infrastructure (phr. 公共基礎設施)"
+          ],
+          "collocations": [
+            {
+              "en": "upgrade IT / cloud infrastructure",
+              "zh": "升級資訊／雲端基礎設施"
+            },
+            {
+              "en": "invest in infrastructure",
+              "zh": "投資基礎建設"
+            },
+            {
+              "en": "aging infrastructure",
+              "zh": "老舊基礎設施"
+            }
+          ],
+          "toeicTip": "科技轉型與政府標案文章超高頻名詞，不可數！",
+          "examples": [
+            {
+              "en": "The company invested heavily in modernizing its cloud infrastructure to handle peak traffic.",
+              "zh": "公司大舉投資現代化其雲端基礎設施，以因應尖峰流量。"
+            },
+            {
+              "en": "Improved rail infrastructure will shorten freight transit times between ports.",
+              "zh": "升級後的鐵路基礎建設將縮短港口間的貨運時間。"
+            }
+          ],
+          "questions": [
+            {
+              "id": "infrastructure-q1",
+              "tag": "TOEIC Part 5 科技語境",
+              "prompt": "Upgrading our network ______ is essential to support hybrid work across branches.",
+              "options": [
+                "infrastructure",
+                "instruction",
+                "obstruction",
+                "destruction"
+              ],
+              "answer": 0,
+              "explanation": "network infrastructure 意為「網路基礎設施」。"
+            },
+            {
+              "id": "infrastructure-q2",
+              "tag": "TOEIC Part 5 詞性用法",
+              "prompt": "Municipal funding has been approved to repair aging public ______.",
+              "options": [
+                "infrastructure",
+                "infrastructures",
+                "instruct",
+                "structural"
+              ],
+              "answer": 0,
+              "explanation": "infrastructure 通常作為不可數名詞使用。"
+            }
+          ]
+        },
+        {
+          "id": "restructure",
+          "num": "05",
+          "word": "restructure",
+          "phonetic": "[riˋstrʌktʃɚ]",
+          "posMeaning": "v. 重組；重整（組織、債務）",
+          "breakdownShort": [
+            {
+              "text": "re- (重新)",
+              "isRoot": false
+            },
+            {
+              "text": "struct (建造)",
+              "isRoot": true
+            },
+            {
+              "text": "-ure (動詞／名詞)",
+              "isRoot": false
+            }
+          ],
+          "morphemes": [
+            {
+              "part": "re-",
+              "role": "字首 Prefix",
+              "meaning": "重新"
+            },
+            {
+              "part": "struct",
+              "role": "字根 Root",
+              "meaning": "建造"
+            },
+            {
+              "part": "-ure",
+              "role": "字尾 Suffix",
+              "meaning": "構成"
+            }
+          ],
+          "logic": "把原有架構打散「重新建構（re- + structure）」，即企業「組織重整、債務重組」。",
+          "family": [
+            "restructuring (n. 重組；改組)"
+          ],
+          "collocations": [
+            {
+              "en": "restructure the department",
+              "zh": "重整部門架構"
+            },
+            {
+              "en": "debt / corporate restructuring",
+              "zh": "債務／企業重組"
+            },
+            {
+              "en": "undergo restructuring",
+              "zh": "進行組織重組"
+            }
+          ],
+          "toeicTip": "財經新聞與企業內部公告必考詞！",
+          "examples": [
+            {
+              "en": "Following the merger, management decided to restructure the regional sales divisions.",
+              "zh": "併購完成後，管理層決定重整區域業務部門。"
+            },
+            {
+              "en": "The airline successfully negotiated a debt restructuring plan with its creditors.",
+              "zh": "該航空公司成功與債權人協商出一項債務重組方案。"
+            }
+          ],
+          "questions": [
+            {
+              "id": "restructure-q1",
+              "tag": "TOEIC Part 5 企業重整",
+              "prompt": "To cut overlapping costs, the parent company plans to ______ its European operations.",
+              "options": [
+                "restructure",
+                "obstruct",
+                "instruct",
+                "construct"
+              ],
+              "answer": 0,
+              "explanation": "為削減重複成本，母公司計畫「重整（restructure）」歐洲業務。"
+            },
+            {
+              "id": "restructure-q2",
+              "tag": "TOEIC Part 5 詞性題",
+              "prompt": "During the corporate ______, no customer-facing services will be interrupted.",
+              "options": [
+                "restructure",
+                "restructuring",
+                "restructured",
+                "structural"
+              ],
+              "answer": 1,
+              "explanation": "corporate restructuring 意為「企業重組」。"
+            }
+          ]
+        },
+        {
+          "id": "constructive",
+          "num": "06",
+          "word": "constructive",
+          "phonetic": "[kənˋstrʌktɪv]",
+          "posMeaning": "adj. 具建設性的；有幫助的",
+          "breakdownShort": [
+            {
+              "text": "con- (共同)",
+              "isRoot": false
+            },
+            {
+              "text": "struct (建造)",
+              "isRoot": true
+            },
+            {
+              "text": "-ive (形容詞字尾)",
+              "isRoot": false
+            }
+          ],
+          "morphemes": [
+            {
+              "part": "con-",
+              "role": "字首 Prefix",
+              "meaning": "共同"
+            },
+            {
+              "part": "struct",
+              "role": "字根 Root",
+              "meaning": "建造"
+            },
+            {
+              "part": "-ive",
+              "role": "字尾 Suffix",
+              "meaning": "具有……性質的"
+            }
+          ],
+          "logic": "能幫助事情「往更好方向建構」的意見或討論，即「具建設性的」。",
+          "family": [
+            "constructively (adv. 具建設性地)",
+            "construct (v. 建造)"
+          ],
+          "collocations": [
+            {
+              "en": "constructive feedback / criticism",
+              "zh": "具建設性的回饋／批評"
+            },
+            {
+              "en": "a constructive dialogue / meeting",
+              "zh": "具建設性的對話／會議"
+            }
+          ],
+          "toeicTip": "績效面談與團隊協作郵件必背搭配：constructive feedback！",
+          "examples": [
+            {
+              "en": "Managers are trained to give clear, constructive feedback during annual performance reviews.",
+              "zh": "主管皆受過訓練，在年度績效面談中提供明確且具建設性的回饋。"
+            },
+            {
+              "en": "We had a very constructive meeting with the supplier and resolved the delivery bottleneck.",
+              "zh": "我們與供應商進行了極具建設性的會議，並解決了交貨瓶頸。"
+            }
+          ],
+          "questions": [
+            {
+              "id": "constructive-q1",
+              "tag": "TOEIC Part 5 經典搭配",
+              "prompt": "The design team welcomed ______ feedback from beta users before the final launch.",
+              "options": [
+                "constructive",
+                "destructive",
+                "obstructive",
+                "structural"
+              ],
+              "answer": 0,
+              "explanation": "constructive feedback 意為「具建設性的回饋」。"
+            },
+            {
+              "id": "constructive-q2",
+              "tag": "TOEIC Part 5 副詞題",
+              "prompt": "Team members were encouraged to respond ______ to differing viewpoints.",
+              "options": [
+                "construct",
+                "construction",
+                "constructive",
+                "constructively"
+              ],
+              "answer": 3,
+              "explanation": "修飾動詞 respond 需用副詞 constructively。"
+            }
+          ]
+        },
+        {
+          "id": "obstruct",
+          "num": "07",
+          "word": "obstruct",
+          "phonetic": "[əbˋstrʌkt]",
+          "posMeaning": "v. 阻礙；堵塞；遮擋",
+          "breakdownShort": [
+            {
+              "text": "ob- (對立／擋在前面)",
+              "isRoot": false
+            },
+            {
+              "text": "struct (堆疊)",
+              "isRoot": true
+            }
+          ],
+          "morphemes": [
+            {
+              "part": "ob-",
+              "role": "字首 Prefix",
+              "meaning": "擋在前面、反對"
+            },
+            {
+              "part": "struct",
+              "role": "字根 Root",
+              "meaning": "堆疊"
+            }
+          ],
+          "logic": "在道路或視線前方「堆東西擋住（ob- + struct）」，就是「阻礙、遮擋」。",
+          "family": [
+            "obstruction (n. 障礙物；阻礙)",
+            "unobstructed (adj. 無遮擋的)"
+          ],
+          "collocations": [
+            {
+              "en": "obstruct the entrance / view",
+              "zh": "擋住入口／視線"
+            },
+            {
+              "en": "obstruct traffic",
+              "zh": "阻礙交通"
+            },
+            {
+              "en": "unobstructed ocean view",
+              "zh": "無遮擋海景"
+            }
+          ],
+          "toeicTip": "工安標語（Do not obstruct emergency exits）與飯店廣告（unobstructed view）兩大考點！",
+          "examples": [
+            {
+              "en": "Boxes and pallets must never obstruct emergency exits or fire extinguishers.",
+              "zh": "紙箱與棧板絕對不可擋住緊急出口或滅火器。"
+            },
+            {
+              "en": "Every suite on the top floor features an unobstructed view of the harbor.",
+              "zh": "頂樓每間套房皆享有毫無遮擋的海港景觀。"
+            }
+          ],
+          "questions": [
+            {
+              "id": "obstruct-q1",
+              "tag": "TOEIC Part 5 工安規範",
+              "prompt": "Delivery carts should not be left in hallways where they might ______ foot traffic.",
+              "options": [
+                "obstruct",
+                "instruct",
+                "construct",
+                "restructure"
+              ],
+              "answer": 0,
+              "explanation": "不可將推車留在走道以免「阻礙（obstruct）」行人通行。"
+            },
+            {
+              "id": "obstruct-q2",
+              "tag": "TOEIC Part 5 飯店廣告",
+              "prompt": "Guests in the rooftop lounge enjoy ______ panoramic views of the city skyline.",
+              "options": [
+                "obstruct",
+                "obstruction",
+                "unobstructed",
+                "obstructing"
+              ],
+              "answer": 2,
+              "explanation": "unobstructed views 意為「無遮擋景觀」。"
+            }
+          ]
+        },
+        {
+          "id": "destructive",
+          "num": "08",
+          "word": "destructive",
+          "phonetic": "[dɪˋstrʌktɪv]",
+          "posMeaning": "adj. 破壞性的；具毀滅性的",
+          "breakdownShort": [
+            {
+              "text": "de- (向下／毀壞)",
+              "isRoot": false
+            },
+            {
+              "text": "struct (建造)",
+              "isRoot": true
+            },
+            {
+              "text": "-ive (形容詞字尾)",
+              "isRoot": false
+            }
+          ],
+          "morphemes": [
+            {
+              "part": "de-",
+              "role": "字首 Prefix",
+              "meaning": "向下、反轉"
+            },
+            {
+              "part": "struct",
+              "role": "字根 Root",
+              "meaning": "建造"
+            },
+            {
+              "part": "-ive",
+              "role": "字尾 Suffix",
+              "meaning": "……性質的"
+            }
+          ],
+          "logic": "把原本建造好的東西「拆毀推倒（de- + struct）」，與 constructive（建設性的）正好相反。",
+          "family": [
+            "destruction (n. 破壞)",
+            "destroy (v. 摧毀)"
+          ],
+          "collocations": [
+            {
+              "en": "destructive storm / impact",
+              "zh": "具破壞性的風暴／衝擊"
+            },
+            {
+              "en": "environmentally destructive",
+              "zh": "對環境具破壞性的"
+            }
+          ],
+          "toeicTip": "環保議題、保險理賠與資安攻擊文章常見詞。",
+          "examples": [
+            {
+              "en": "The insurance policy covers property damage caused by destructive coastal storms.",
+              "zh": "這份保單涵蓋具破壞性的沿海風暴所造成的財產損失。"
+            },
+            {
+              "en": "The new packaging replaces environmentally destructive plastics with compostable fibers.",
+              "zh": "新包裝以可堆肥纖維取代對環境具破壞性的塑膠。"
+            }
+          ],
+          "questions": [
+            {
+              "id": "destructive-q1",
+              "tag": "TOEIC Part 5 反義辨析",
+              "prompt": "Unchecked malware can have a ______ impact on corporate financial databases.",
+              "options": [
+                "destructive",
+                "constructive",
+                "instructive",
+                "structural"
+              ],
+              "answer": 0,
+              "explanation": "惡意軟體會對企業財務資料庫造成「破壞性（destructive）」衝擊。"
+            },
+            {
+              "id": "destructive-q2",
+              "tag": "TOEIC Part 5 詞性題",
+              "prompt": "Rapid deforestation has led to the ______ of vital wildlife habitats.",
+              "options": [
+                "destroy",
+                "destructive",
+                "destruction",
+                "destroying"
+              ],
+              "answer": 2,
+              "explanation": "the 與 of 之間需填名詞 destruction（破壞）。"
+            }
+          ]
+        },
+        {
+          "id": "instructor",
+          "num": "09",
+          "word": "instructor",
+          "phonetic": "[ɪnˋstrʌktɚ]",
+          "posMeaning": "n. 講師；指導員；教練",
+          "breakdownShort": [
+            {
+              "text": "in- (在內)",
+              "isRoot": false
+            },
+            {
+              "text": "struct (建立)",
+              "isRoot": true
+            },
+            {
+              "text": "-or (人)",
+              "isRoot": false
+            }
+          ],
+          "morphemes": [
+            {
+              "part": "in-",
+              "role": "字首 Prefix",
+              "meaning": "在內"
+            },
+            {
+              "part": "struct",
+              "role": "字根 Root",
+              "meaning": "建立"
+            },
+            {
+              "part": "-or",
+              "role": "字尾 Suffix",
+              "meaning": "人"
+            }
+          ],
+          "logic": "負責指導並幫學員建立技能的人，即「講師、培訓師、教練」。",
+          "family": [
+            "instruct (v. 指導)",
+            "instruction (n. 指導；說明)"
+          ],
+          "collocations": [
+            {
+              "en": "certified instructor",
+              "zh": "合格講師／認證教練"
+            },
+            {
+              "en": "workshop / fitness instructor",
+              "zh": "工作坊講師／健身教練"
+            },
+            {
+              "en": "instructor-led training",
+              "zh": "講師帶領的實體訓練"
+            }
+          ],
+          "toeicTip": "企業教育訓練公告、研討會與健身中心廣告超高頻人物名詞。",
+          "examples": [
+            {
+              "en": "Each hands-on coding workshop is led by an experienced industry instructor.",
+              "zh": "每場實作程式工作坊皆由資深業界講師帶領。"
+            },
+            {
+              "en": "Participants may submit questions to the instructor prior to the webinar.",
+              "zh": "參加者可在線上研討會開始前先向講師提問。"
+            }
+          ],
+          "questions": [
+            {
+              "id": "instructor-q1",
+              "tag": "TOEIC Part 5 培訓語境",
+              "prompt": "Our wellness center is hiring a certified yoga ______ for weekday evening classes.",
+              "options": [
+                "instructor",
+                "instruction",
+                "contractor",
+                "supervisor"
+              ],
+              "answer": 0,
+              "explanation": "聘請合格瑜珈「教練／講師（instructor）」。"
+            },
+            {
+              "id": "instructor-q2",
+              "tag": "TOEIC Part 5 詞性辨析",
+              "prompt": "Feedback forms rated the workshop ______ highly for her clear explanations.",
+              "options": [
+                "instruct",
+                "instruction",
+                "instructor",
+                "instructive"
+              ],
+              "answer": 2,
+              "explanation": "由後文 her 可知評分對象是人，故選 instructor。"
+            }
+          ]
+        },
+        {
+          "id": "reconstruction",
+          "num": "10",
+          "word": "reconstruction",
+          "phonetic": "[͵rikənˋstrʌktʃən]",
+          "posMeaning": "n. 重建；改建；復原",
+          "breakdownShort": [
+            {
+              "text": "re- (再次)",
+              "isRoot": false
+            },
+            {
+              "text": "con- (共同)",
+              "isRoot": false
+            },
+            {
+              "text": "struct (建造)",
+              "isRoot": true
+            },
+            {
+              "text": "-ion (名詞字尾)",
+              "isRoot": false
+            }
+          ],
+          "morphemes": [
+            {
+              "part": "re-",
+              "role": "字首 Prefix",
+              "meaning": "再次"
+            },
+            {
+              "part": "con-",
+              "role": "字首 Prefix",
+              "meaning": "共同"
+            },
+            {
+              "part": "struct",
+              "role": "字根 Root",
+              "meaning": "建造"
+            },
+            {
+              "part": "-ion",
+              "role": "字尾 Suffix",
+              "meaning": "名詞字尾"
+            }
+          ],
+          "logic": "毀損或老舊後「再次重新建造（re- + construction）」，即「重建工程」。",
+          "family": [
+            "reconstruct (v. 重建；還原)"
+          ],
+          "collocations": [
+            {
+              "en": "undergo major reconstruction",
+              "zh": "進行大規模重建"
+            },
+            {
+              "en": "historic building reconstruction",
+              "zh": "歷史建築重建"
+            }
+          ],
+          "toeicTip": "市政公告、交通改道與建築專案新聞常見詞。",
+          "examples": [
+            {
+              "en": "The terminal will undergo a two-year reconstruction to double passenger capacity.",
+              "zh": "該航廈將進行為期兩年的重建工程，使旅客容量倍增。"
+            },
+            {
+              "en": "Traffic on Main Street will be rerouted during the bridge reconstruction phase.",
+              "zh": "橋梁重建期間，大街交通將進行改道。"
+            }
+          ],
+          "questions": [
+            {
+              "id": "reconstruction-q1",
+              "tag": "TOEIC Part 5 市政工程",
+              "prompt": "The historic theater reopened last Friday after an extensive three-year ______.",
+              "options": [
+                "reconstruction",
+                "instruction",
+                "obstruction",
+                "destruction"
+              ],
+              "answer": 0,
+              "explanation": "歷經三年大規模「重建（reconstruction）」後重新開幕。"
+            },
+            {
+              "id": "reconstruction-q2",
+              "tag": "TOEIC Part 5 詞性題",
+              "prompt": "Architects used archival photographs to accurately ______ the original facade.",
+              "options": [
+                "reconstruction",
+                "reconstruct",
+                "reconstructed",
+                "reconstructing"
+              ],
+              "answer": 1,
+              "explanation": "to 後接原形動詞 reconstruct（重建／還原）。"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "root": "mit",
+      "meaning": "送出／派遣／允許",
+      "category": "變化與流動",
+      "date": "2026-12-20",
+      "issue_no": 6,
+      "badge": "多益核心字根",
+      "title": "按下「送出」之後，申請、承諾與責任如何流動？",
+      "subtitle": "辦公室天天都在用的 submit、permit、commit 一次串聯",
+      "keywords": [
+        "提交",
+        "許可",
+        "承諾"
+      ],
+      "tagline": "送出行動，也送出信任",
+      "memory_tip": "mit/miss 都是「送出」：sub-mit（從下往上送→提交）、per-mit（完全放行送過→允許）、o-mit（送開漏掉→省略）。",
+      "image": "",
+      "words": [
+        {
+          "id": "submit",
+          "num": "01",
+          "word": "submit",
+          "phonetic": "[səbˋmɪt]",
+          "posMeaning": "v. 提交；呈遞；順從",
+          "breakdownShort": [
+            {
+              "text": "sub- (從下方)",
+              "isRoot": false
+            },
+            {
+              "text": "mit (送出)",
+              "isRoot": true
+            }
+          ],
+          "morphemes": [
+            {
+              "part": "sub-",
+              "role": "字首 Prefix",
+              "meaning": "由下往上"
+            },
+            {
+              "part": "mit",
+              "role": "字根 Root",
+              "meaning": "送出"
+            }
+          ],
+          "logic": "把文件「由下往上呈送（sub- + mit）」給主管或單位，就是「提交」。",
+          "family": [
+            "submission (n. 提交；申請件)",
+            "submitted (v. 過去式，雙寫 t)"
+          ],
+          "collocations": [
+            {
+              "en": "submit an application / report / claim",
+              "zh": "提交申請／報告／報帳單"
+            },
+            {
+              "en": "submission deadline",
+              "zh": "截止期限"
+            },
+            {
+              "en": "submit electronically",
+              "zh": "以電子方式提交"
+            }
+          ],
+          "toeicTip": "多益第一高頻職場動詞！注意過去式要雙寫 t（submitted），名詞為 submission。",
+          "examples": [
+            {
+              "en": "All expense claims must be submitted through the HR portal by the end of the month.",
+              "zh": "所有費用報帳必須在月底前透過人資系統提交。"
+            },
+            {
+              "en": "Late submissions will not be considered for the annual innovation grant.",
+              "zh": "逾期提交的申請件將不納入年度創新補助評選。"
+            }
+          ],
+          "questions": [
+            {
+              "id": "submit-q1",
+              "tag": "TOEIC Part 5 詞性題",
+              "prompt": "Please confirm that your final ______ includes both a cover letter and a resume.",
+              "options": [
+                "submit",
+                "submitted",
+                "submission",
+                "submitting"
+              ],
+              "answer": 2,
+              "explanation": "your final 後需接名詞 submission（提交文件）。"
+            },
+            {
+              "id": "submit-q2",
+              "tag": "TOEIC Part 5 職場高頻",
+              "prompt": "Vendors are invited to ______ sealed bids no later than 5:00 P.M. on Friday.",
+              "options": [
+                "submit",
+                "omit",
+                "permit",
+                "transmit"
+              ],
+              "answer": 0,
+              "explanation": "submit sealed bids 意為「提交密封標書」。"
+            }
+          ]
+        },
+        {
+          "id": "permit",
+          "num": "02",
+          "word": "permit",
+          "phonetic": "[pɚˋmɪt] / [ˋpɝmɪt]",
+          "posMeaning": "v. 允許；准許；n. 許可證",
+          "breakdownShort": [
+            {
+              "text": "per- (穿透／完全)",
+              "isRoot": false
+            },
+            {
+              "text": "mit (送出／放行)",
+              "isRoot": true
+            }
+          ],
+          "morphemes": [
+            {
+              "part": "per-",
+              "role": "字首 Prefix",
+              "meaning": "穿透、完全"
+            },
+            {
+              "part": "mit",
+              "role": "字根 Root",
+              "meaning": "放行、送出"
+            }
+          ],
+          "logic": "讓通行完全「放行通過（per- + mit）」，當動詞是「允許」，當名詞是「許可證（如停車證）」。",
+          "family": [
+            "permission (n. 許可，不可數)",
+            "permissible (adj. 容許的)"
+          ],
+          "collocations": [
+            {
+              "en": "parking / work / building permit",
+              "zh": "停車證／工作證／建築執照"
+            },
+            {
+              "en": "weather permitting",
+              "zh": "如果天氣允許"
+            },
+            {
+              "en": "permit someone to do sth.",
+              "zh": "允許某人做某事"
+            }
+          ],
+          "toeicTip": "超重要區分：permit 當名詞是「實體許可證（可數）」，permission 是「口頭／抽象許可（不可數）」！",
+          "examples": [
+            {
+              "en": "Employees must display a valid parking permit on their dashboard.",
+              "zh": "員工必須在儀表板上出示有效的停車證。"
+            },
+            {
+              "en": "Weather permitting, the company picnic will be held on the riverside lawn.",
+              "zh": "若天氣允許，公司野餐將在河畔草坪舉行。"
+            }
+          ],
+          "questions": [
+            {
+              "id": "permit-q1",
+              "tag": "TOEIC Part 5 名詞辨析",
+              "prompt": "Contractors must obtain a city building ______ before starting electrical work.",
+              "options": [
+                "permit",
+                "permission",
+                "submission",
+                "omission"
+              ],
+              "answer": 0,
+              "explanation": "前有不定冠詞 a，指實體執照「建築許可證（building permit）」。"
+            },
+            {
+              "id": "permit-q2",
+              "tag": "TOEIC Part 5 分詞構句",
+              "prompt": "Time ______, we will also tour the automated packaging facility after lunch.",
+              "options": [
+                "permit",
+                "permitting",
+                "permitted",
+                "permission"
+              ],
+              "answer": 1,
+              "explanation": "Time permitting 為獨立分詞構句「若時間允許」。"
+            }
+          ]
+        },
+        {
+          "id": "commit",
+          "num": "03",
+          "word": "commit",
+          "phonetic": "[kəˋmɪt]",
+          "posMeaning": "v. 承諾；投入；犯（錯／罪）",
+          "breakdownShort": [
+            {
+              "text": "com- (共同／完全)",
+              "isRoot": false
+            },
+            {
+              "text": "mit (交付／送出)",
+              "isRoot": true
+            }
+          ],
+          "morphemes": [
+            {
+              "part": "com-",
+              "role": "字首 Prefix",
+              "meaning": "完全、共同"
+            },
+            {
+              "part": "mit",
+              "role": "字根 Root",
+              "meaning": "交付、送出"
+            }
+          ],
+          "logic": "把自己的信用與心力「完全交付出去（com- + mit）」，即「承諾、全力投入」。",
+          "family": [
+            "commitment (n. 承諾；投入)",
+            "committed (adj. 堅定投入的)",
+            "committee (n. 委員會)"
+          ],
+          "collocations": [
+            {
+              "en": "be committed to + V-ing / N",
+              "zh": "致力於……"
+            },
+            {
+              "en": "make a commitment to",
+              "zh": "對……做出承諾"
+            },
+            {
+              "en": "commit resources to",
+              "zh": "投入資源於"
+            }
+          ],
+          "toeicTip": "跟 dedicated 一樣是必考陷阱：be committed to 後的 to 是介系詞，接 V-ing 或名詞！",
+          "examples": [
+            {
+              "en": "Our brand is deeply committed to reducing carbon emissions across all factories.",
+              "zh": "我們的品牌堅定致力於降低所有工廠的碳排放。"
+            },
+            {
+              "en": "We appreciate your long-term commitment to delivering outstanding client service.",
+              "zh": "我們感謝您長期以來對提供卓越客戶服務的投入。"
+            }
+          ],
+          "questions": [
+            {
+              "id": "commit-q1",
+              "tag": "TOEIC Part 5 必考文法",
+              "prompt": "The airline is committed to ______ its on-time arrival rate this quarter.",
+              "options": [
+                "improve",
+                "improving",
+                "improved",
+                "improvement"
+              ],
+              "answer": 1,
+              "explanation": "be committed to 後接動名詞 improving。"
+            },
+            {
+              "id": "commit-q2",
+              "tag": "TOEIC Part 5 詞性題",
+              "prompt": "Her strong ______ to workplace safety earned praise from senior leadership.",
+              "options": [
+                "commit",
+                "committed",
+                "commitment",
+                "committee"
+              ],
+              "answer": 2,
+              "explanation": "strong 後接名詞 commitment（承諾／投入）。"
+            }
+          ]
+        },
+        {
+          "id": "transmit",
+          "num": "04",
+          "word": "transmit",
+          "phonetic": "[trænsˋmɪt]",
+          "posMeaning": "v. 傳輸；傳送；傳播",
+          "breakdownShort": [
+            {
+              "text": "trans- (跨越)",
+              "isRoot": false
+            },
+            {
+              "text": "mit (送出)",
+              "isRoot": true
+            }
+          ],
+          "morphemes": [
+            {
+              "part": "trans-",
+              "role": "字首 Prefix",
+              "meaning": "跨越"
+            },
+            {
+              "part": "mit",
+              "role": "字根 Root",
+              "meaning": "送出"
+            }
+          ],
+          "logic": "把訊號、資料或訊息「跨距離送出（trans- + mit）」，即「傳輸」。",
+          "family": [
+            "transmission (n. 傳輸；傳動系統)",
+            "transmitter (n. 發射器)"
+          ],
+          "collocations": [
+            {
+              "en": "transmit encrypted data",
+              "zh": "傳輸加密資料"
+            },
+            {
+              "en": "transmit a signal",
+              "zh": "傳送訊號"
+            },
+            {
+              "en": "data transmission",
+              "zh": "資料傳輸"
+            }
+          ],
+          "toeicTip": "電信、資安與 IT 技術文件超高頻字，注意名詞為 transmission。",
+          "examples": [
+            {
+              "en": "All payment details are encrypted before they are transmitted over the network.",
+              "zh": "所有付款資訊在透過網路傳輸前皆會經過加密。"
+            },
+            {
+              "en": "Fiber-optic cables enable high-speed data transmission with minimal signal loss.",
+              "zh": "光纖電纜能以極低的訊號耗損實現高速資料傳輸。"
+            }
+          ],
+          "questions": [
+            {
+              "id": "transmit-q1",
+              "tag": "TOEIC Part 5 資安語境",
+              "prompt": "The updated protocol protects sensitive files as they are ______ between servers.",
+              "options": [
+                "transmitted",
+                "omitted",
+                "permitted",
+                "remitted"
+              ],
+              "answer": 0,
+              "explanation": "敏感檔案在伺服器間「傳輸（transmitted）」時受到保護。"
+            },
+            {
+              "id": "transmit-q2",
+              "tag": "TOEIC Part 5 詞性題",
+              "prompt": "Interruptions in wireless ______ were resolved after replacing the rooftop antenna.",
+              "options": [
+                "transmit",
+                "transmitted",
+                "transmission",
+                "transmitter"
+              ],
+              "answer": 2,
+              "explanation": "wireless transmission 意為「無線傳輸」。"
+            }
+          ]
+        },
+        {
+          "id": "omit",
+          "num": "05",
+          "word": "omit",
+          "phonetic": "[oˋmɪt]",
+          "posMeaning": "v. 省略；遺漏；未納入",
+          "breakdownShort": [
+            {
+              "text": "o- (離開／放棄)",
+              "isRoot": false
+            },
+            {
+              "text": "mit (送出)",
+              "isRoot": true
+            }
+          ],
+          "morphemes": [
+            {
+              "part": "o- (ob-)",
+              "role": "字首 Prefix",
+              "meaning": "放開、省略"
+            },
+            {
+              "part": "mit",
+              "role": "字根 Root",
+              "meaning": "送出"
+            }
+          ],
+          "logic": "刻意或無意間「放開沒送進去」，就是「省略、遺漏」。",
+          "family": [
+            "omission (n. 遺漏；疏忽)",
+            "omitted (v. 過去式，雙寫 t)"
+          ],
+          "collocations": [
+            {
+              "en": "omit a detail / item",
+              "zh": "遺漏某項細節／品項"
+            },
+            {
+              "en": "accidentally omitted",
+              "zh": "不慎遺漏"
+            },
+            {
+              "en": "errors and omissions",
+              "zh": "錯誤與遺漏"
+            }
+          ],
+          "toeicTip": "訂正信、發票更正與編輯校對信件高頻詞！注意過去式 omitted 雙寫 t。",
+          "examples": [
+            {
+              "en": "We apologize that your company logo was accidentally omitted from the event brochure.",
+              "zh": "非常抱歉，貴公司標誌不慎從活動手冊中遺漏了。"
+            },
+            {
+              "en": "Please verify the invoice carefully so no billable hours are omitted.",
+              "zh": "請仔細核對發票，確保沒有遺漏任何可計費工時。"
+            }
+          ],
+          "questions": [
+            {
+              "id": "omit-q1",
+              "tag": "TOEIC Part 5 更正郵件",
+              "prompt": "Two shipping charges were mistakenly ______ from last month's billing statement.",
+              "options": [
+                "omitted",
+                "committed",
+                "permitted",
+                "submitted"
+              ],
+              "answer": 0,
+              "explanation": "兩筆運費不慎從上月帳單中「遺漏（omitted）」。"
+            },
+            {
+              "id": "omit-q2",
+              "tag": "TOEIC Part 5 詞性題",
+              "prompt": "The editor corrected several factual errors and ______ before the second printing.",
+              "options": [
+                "omit",
+                "omitted",
+                "omissions",
+                "omitting"
+              ],
+              "answer": 2,
+              "explanation": "and 連接複數名詞 errors 與 omissions（遺漏）。"
+            }
+          ]
+        },
+        {
+          "id": "admit",
+          "num": "06",
+          "word": "admit",
+          "phonetic": "[ədˋmɪt]",
+          "posMeaning": "v. 承認；准許進入；接納",
+          "breakdownShort": [
+            {
+              "text": "ad- (朝向)",
+              "isRoot": false
+            },
+            {
+              "text": "mit (送入)",
+              "isRoot": true
+            }
+          ],
+          "morphemes": [
+            {
+              "part": "ad-",
+              "role": "字首 Prefix",
+              "meaning": "朝向、進入"
+            },
+            {
+              "part": "mit",
+              "role": "字根 Root",
+              "meaning": "送入"
+            }
+          ],
+          "logic": "「允許進入（ad- + mit）」某個場館或機構，也引申為心防打開而「承認」。",
+          "family": [
+            "admission (n. 入場費；准入；承認)",
+            "admittedly (adv. 誠然)"
+          ],
+          "collocations": [
+            {
+              "en": "free admission",
+              "zh": "免費入場"
+            },
+            {
+              "en": "admission fee / ticket",
+              "zh": "入場費／門票"
+            },
+            {
+              "en": "admit a mistake",
+              "zh": "承認錯誤"
+            }
+          ],
+          "toeicTip": "藝廊、博物館與展覽公告必考名詞 admission（入場費／入場資格）！",
+          "examples": [
+            {
+              "en": "Admission to the weekend design expo is free for guests who register online.",
+              "zh": "線上報名的來賓可免費入場參觀週末設計展。"
+            },
+            {
+              "en": "No visitors will be admitted to the auditorium once the keynote speech begins.",
+              "zh": "主題演講開始後將不再開放觀眾入場。"
+            }
+          ],
+          "questions": [
+            {
+              "id": "admit-q1",
+              "tag": "TOEIC Part 5 展覽公告",
+              "prompt": "General ______ to the botanical garden includes access to the glass conservatory.",
+              "options": [
+                "admission",
+                "submission",
+                "commission",
+                "transmission"
+              ],
+              "answer": 0,
+              "explanation": "general admission 意為「一般入場券／門票」。"
+            },
+            {
+              "id": "admit-q2",
+              "tag": "TOEIC Part 5 場館規定",
+              "prompt": "Ticket holders will be ______ starting 30 minutes prior to the concert.",
+              "options": [
+                "admitted",
+                "omitted",
+                "remitted",
+                "committed"
+              ],
+              "answer": 0,
+              "explanation": "持票人將於開演前 30 分鐘起「准許入場（admitted）」。"
+            }
+          ]
+        },
+        {
+          "id": "remit",
+          "num": "07",
+          "word": "remit",
+          "phonetic": "[rɪˋmɪt]",
+          "posMeaning": "v. 匯款；支付；免除",
+          "breakdownShort": [
+            {
+              "text": "re- (寄回)",
+              "isRoot": false
+            },
+            {
+              "text": "mit (送出)",
+              "isRoot": true
+            }
+          ],
+          "morphemes": [
+            {
+              "part": "re-",
+              "role": "字首 Prefix",
+              "meaning": "寄回、回送"
+            },
+            {
+              "part": "mit",
+              "role": "字根 Root",
+              "meaning": "送出"
+            }
+          ],
+          "logic": "收到帳單後把款項「寄回去（re- + mit）」，在會計金融中即「匯款、付款」。",
+          "family": [
+            "remittance (n. 匯款；付款單)"
+          ],
+          "collocations": [
+            {
+              "en": "remit payment by wire transfer",
+              "zh": "以電匯付款"
+            },
+            {
+              "en": "remittance advice / slip",
+              "zh": "匯款通知單"
+            }
+          ],
+          "toeicTip": "多益 850+ 財務帳單高頻字！看到 remit payment 就是「匯款／繳款」。",
+          "examples": [
+            {
+              "en": "Please remit payment within 30 days of the invoice date to avoid late fees.",
+              "zh": "請於發票日起 30 天內匯款，以免產生逾期費用。"
+            },
+            {
+              "en": "Include your account number on the remittance slip for faster processing.",
+              "zh": "請在匯款單上註明您的帳號，以便加速入帳處理。"
+            }
+          ],
+          "questions": [
+            {
+              "id": "remit-q1",
+              "tag": "TOEIC Part 5 帳單用語",
+              "prompt": "Clients may ______ payment via bank transfer or corporate credit card.",
+              "options": [
+                "remit",
+                "omit",
+                "admit",
+                "permit"
+              ],
+              "answer": 0,
+              "explanation": "remit payment 意為「匯款／支付款項」。"
+            },
+            {
+              "id": "remit-q2",
+              "tag": "TOEIC Part 5 詞性題",
+              "prompt": "Please email a copy of the ______ receipt to our accounting department.",
+              "options": [
+                "remit",
+                "remitted",
+                "remittance",
+                "remitting"
+              ],
+              "answer": 2,
+              "explanation": "remittance receipt 意為「匯款收據」。"
+            }
+          ]
+        },
+        {
+          "id": "committee",
+          "num": "08",
+          "word": "committee",
+          "phonetic": "[kəˋmɪtɪ]",
+          "posMeaning": "n. 委員會",
+          "breakdownShort": [
+            {
+              "text": "com- (共同)",
+              "isRoot": false
+            },
+            {
+              "text": "mit (託付)",
+              "isRoot": true
+            },
+            {
+              "text": "-ee (被託付者)",
+              "isRoot": false
+            }
+          ],
+          "morphemes": [
+            {
+              "part": "com-",
+              "role": "字首 Prefix",
+              "meaning": "共同"
+            },
+            {
+              "part": "mit",
+              "role": "字根 Root",
+              "meaning": "託付"
+            },
+            {
+              "part": "-ee",
+              "role": "字尾 Suffix",
+              "meaning": "受託對象"
+            }
+          ],
+          "logic": "一群「共同被託付任務（com- + mit + -ee）」的人所組成的團體，即「委員會」。",
+          "family": [
+            "selection committee (phr. 遴選委員會)",
+            "steering committee (phr. 指導委員會)"
+          ],
+          "collocations": [
+            {
+              "en": "serve on a committee",
+              "zh": "在委員會任職"
+            },
+            {
+              "en": "review / selection committee",
+              "zh": "審查／遴選委員會"
+            },
+            {
+              "en": "committee members",
+              "zh": "委員會成員"
+            }
+          ],
+          "toeicTip": "注意搭配介系詞：serve ON a committee（在委員會任職）！",
+          "examples": [
+            {
+              "en": "The selection committee will interview five finalists for the research fellowship.",
+              "zh": "遴選委員會將面試五位研究獎助金決選入圍者。"
+            },
+            {
+              "en": "Ms. Park was invited to serve on the company's sustainability committee.",
+              "zh": "朴女士獲邀加入公司的永續發展委員會。"
+            }
+          ],
+          "questions": [
+            {
+              "id": "committee-q1",
+              "tag": "TOEIC Part 5 介系詞搭配",
+              "prompt": "Representatives from every branch serve ______ the employee wellness committee.",
+              "options": [
+                "on",
+                "at",
+                "by",
+                "into"
+              ],
+              "answer": 0,
+              "explanation": "serve on a committee 為固定片語「在委員會任職」。"
+            },
+            {
+              "id": "committee-q2",
+              "tag": "TOEIC Part 5 組織語境",
+              "prompt": "The budget ______ will meet on Thursday to finalize next year's allocations.",
+              "options": [
+                "committee",
+                "commitment",
+                "commission",
+                "submission"
+              ],
+              "answer": 0,
+              "explanation": "budget committee 意為「預算委員會」。"
+            }
+          ]
+        },
+        {
+          "id": "commission",
+          "num": "09",
+          "word": "commission",
+          "phonetic": "[kəˋmɪʃən]",
+          "posMeaning": "n. 佣金；委員會；委託；v. 委託製作",
+          "breakdownShort": [
+            {
+              "text": "com- (共同)",
+              "isRoot": false
+            },
+            {
+              "text": "miss (派遣／託付)",
+              "isRoot": true
+            },
+            {
+              "text": "-ion (名詞字尾)",
+              "isRoot": false
+            }
+          ],
+          "morphemes": [
+            {
+              "part": "com-",
+              "role": "字首 Prefix",
+              "meaning": "共同"
+            },
+            {
+              "part": "miss (mit)",
+              "role": "字根 Root",
+              "meaning": "託付、派遣"
+            },
+            {
+              "part": "-ion",
+              "role": "字尾 Suffix",
+              "meaning": "名詞字尾"
+            }
+          ],
+          "logic": "被託付成交業務後獲得的報酬是「佣金」，或正式「委託（建築師／藝術家）製作」。",
+          "family": [
+            "sales commission (phr. 業務佣金)",
+            "commission an artwork (phr. 委託創作)"
+          ],
+          "collocations": [
+            {
+              "en": "earn a 5% commission on sales",
+              "zh": "賺取 5% 銷售佣金"
+            },
+            {
+              "en": "commission a study / mural",
+              "zh": "委託進行研究／創作壁畫"
+            },
+            {
+              "en": "out of commission",
+              "zh": "故障停用"
+            }
+          ],
+          "toeicTip": "業務薪資（base salary plus commission）與委託專案（commission a study）兩大必考義！",
+          "examples": [
+            {
+              "en": "Real estate agents earn a competitive commission on every completed property sale.",
+              "zh": "房仲人員每完成一筆房產交易皆可獲得優渥佣金。"
+            },
+            {
+              "en": "The museum commissioned a renowned sculptor to create a centerpiece for the plaza.",
+              "zh": "博物館委託一位知名雕塑家為廣場創作核心雕塑品。"
+            }
+          ],
+          "questions": [
+            {
+              "id": "commission-q1",
+              "tag": "TOEIC Part 5 薪資結構",
+              "prompt": "Sales associates receive a fixed base salary plus a monthly ______ based on revenue.",
+              "options": [
+                "commission",
+                "omission",
+                "admission",
+                "transmission"
+              ],
+              "answer": 0,
+              "explanation": "底薪加「佣金（commission）」為多益業務招募經典考點。"
+            },
+            {
+              "id": "commission-q2",
+              "tag": "TOEIC Part 5 動詞用法",
+              "prompt": "The transit authority ______ an independent firm to evaluate passenger satisfaction.",
+              "options": [
+                "commissioned",
+                "omitted",
+                "permitted",
+                "remitted"
+              ],
+              "answer": 0,
+              "explanation": "委託（commissioned）獨立顧問公司進行滿意度評估。"
+            }
+          ]
+        },
+        {
+          "id": "mission",
+          "num": "10",
+          "word": "mission",
+          "phonetic": "[ˋmɪʃən]",
+          "posMeaning": "n. 使命；任務；代表團",
+          "breakdownShort": [
+            {
+              "text": "miss (派遣)",
+              "isRoot": true
+            },
+            {
+              "text": "-ion (名詞字尾)",
+              "isRoot": false
+            }
+          ],
+          "morphemes": [
+            {
+              "part": "miss (mit)",
+              "role": "字根 Root",
+              "meaning": "派遣、送出"
+            },
+            {
+              "part": "-ion",
+              "role": "字尾 Suffix",
+              "meaning": "名詞字尾"
+            }
+          ],
+          "logic": "被「派遣出去（miss）」要達成的核心目標，即企業「使命、任務」或「貿易代表團」。",
+          "family": [
+            "mission statement (phr. 企業使命宣言)",
+            "trade mission (phr. 貿易訪問團)"
+          ],
+          "collocations": [
+            {
+              "en": "company mission statement",
+              "zh": "企業使命宣言"
+            },
+            {
+              "en": "trade / diplomatic mission",
+              "zh": "貿易／外交訪問團"
+            },
+            {
+              "en": "on a mission to...",
+              "zh": "肩負……使命"
+            }
+          ],
+          "toeicTip": "企業網站介紹必考詞：mission statement（使命宣言）。",
+          "examples": [
+            {
+              "en": "Our core mission is to make renewable energy affordable for every household.",
+              "zh": "我們的核心使命是讓再生能源成為每個家庭都負擔得起的選擇。"
+            },
+            {
+              "en": "A trade mission from Taipei visited Munich to explore green-tech partnerships.",
+              "zh": "來自台北的貿易代表團造訪慕尼黑，探索綠能科技合作。"
+            }
+          ],
+          "questions": [
+            {
+              "id": "mission-q1",
+              "tag": "TOEIC Part 5 企業簡介",
+              "prompt": "The company's ______ statement highlights innovation, integrity, and customer trust.",
+              "options": [
+                "mission",
+                "omission",
+                "permission",
+                "transmission"
+              ],
+              "answer": 0,
+              "explanation": "mission statement 意為「企業使命宣言」。"
+            },
+            {
+              "id": "mission-q2",
+              "tag": "TOEIC Part 5 商務新聞",
+              "prompt": "Executives joined an overseas trade ______ aimed at strengthening export ties.",
+              "options": [
+                "mission",
+                "submission",
+                "remittance",
+                "admission"
+              ],
+              "answer": 0,
+              "explanation": "trade mission 意為「貿易代表團」。"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
